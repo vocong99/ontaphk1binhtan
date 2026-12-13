@@ -395,6 +395,75 @@ details.notes summary{font-weight:800;cursor:pointer;font-size:18px}
 #fxCtx{z-index:10}#fxCtx .sub{padding-left:26px}
 .wta{width:100%;box-sizing:border-box;min-height:96px;margin-top:8px;font:600 17px inherit;font-family:inherit;border:3px solid var(--ink);border-radius:14px;padding:8px 12px;resize:vertical}
 @media(max-width:700px){.fx-nav{width:92px}.nv{font-size:12px;padding:5px 4px}.fxi{width:84px}.fx-tools{flex-wrap:wrap}}
+/* ---- giao diện phần mềm thật hơn ---- */
+.pp-app.word .pp-title{background:#2b579a}.pp-app.ppt .pp-title{background:#b7472a}
+.pp-title{gap:10px}.pp-tt{flex:1;text-align:center;font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pp-wc{display:flex;gap:0}.pp-wc i{font-style:normal;width:34px;text-align:center;opacity:.9;font-size:14px}.pp-wc i.x:hover{background:#e81123}
+.pp-qs{margin-left:0;display:flex;gap:2px}.pp-qs button{font-size:14px;color:#fff}
+.pp-app.word .pp-tabs button.ft{background:#2b579a}.pp-app.ppt .pp-tabs button.ft{background:#b7472a}
+.pp-app.word .pp-tabs button.on{border-bottom-color:#2b579a;color:#2b579a}
+.pp-tabs{overflow-x:auto;white-space:nowrap}.pp-tabs button{font-size:13.5px;padding:5px 11px}
+.rbody{display:flex;gap:6px;align-items:flex-start;flex:1}
+.rg{padding:3px 8px 2px;min-width:0}
+.rg .col{display:flex;flex-direction:column;gap:2px}
+.rg button.big{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:56px;padding:3px 8px;font-size:12px;line-height:1.1}
+.rg button.big span{display:block;font-size:22px;line-height:1.1}
+.rg button.dis{opacity:.55}.rg button.bigw{padding:10px 18px;font-size:15px;min-height:44px}
+.rg .col button,.rr button{min-height:26px;font-size:13px;padding:2px 8px}
+.fc{display:flex;align-items:center;gap:2px}.fc .A{font-weight:900;font-size:17px;border-bottom:4px solid #e02020;line-height:1;padding:0 3px}.fc select{width:100px}
+.sty{display:flex;gap:4px}.sty span{display:flex;flex-direction:column;border:1.5px solid #cfc7ec;border-radius:4px;padding:3px 8px;font-size:15px;min-width:64px;background:#fff}.sty span.on{border-color:#2b579a;background:#e5eefc}.sty span.h{color:#2f5496;font-size:17px}.sty small{font-size:10px;color:#666}
+.pp-rib{min-height:84px}
+.pp-stage{background:#e4e4e8;padding:6px 10px 12px;gap:6px}
+.pp-app.word .pp-stage{background:#d9dce2}
+.ruler{display:none;width:min(100%,640px);height:18px;background:#fff;border:1px solid #bbb;background-image:repeating-linear-gradient(90deg,#999 0 1px,transparent 1px 24px);background-size:100% 6px;background-repeat:repeat-x;background-position:0 12px;position:relative;flex:none}
+.ruler::after{content:"";position:absolute;left:8%;right:8%;top:0;bottom:0;border-left:2px solid #2b579a;border-right:2px solid #2b579a;opacity:.6}
+.pp-slide.doc{border:1px solid #aaa;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.pp-slide{border-radius:0}
+.pp-notes{width:min(100%,640px);background:#fff;border:1px solid #c8c8c8;padding:6px 10px;color:#9a9aaa;font-weight:600;font-size:13px;flex:none}
+.pp-status{display:flex;gap:18px;background:#2b579a;color:#fff;font-size:12px;font-weight:600;padding:3px 12px}
+.pp-app.ppt .pp-status{background:#b7472a}.pp-status .zm{margin-left:auto;letter-spacing:1px}
+.pp-thumbs .th{border-radius:3px;padding:3px}.pp-thumbs .mini{aspect-ratio:16/9;background:#fff;border:1px solid #bbb;font-size:9px;padding:3px;overflow:hidden;margin-top:2px}
+.pp-edit{position:fixed!important;left:0;bottom:0;width:1px!important;height:1px;opacity:0;overflow:hidden;border:0!important;padding:0!important;margin:0;pointer-events:none}
+.pp-edit textarea{width:1px!important;height:1px;padding:0!important;border:0!important}
+.caret{display:inline-block;width:2px;height:1em;background:#111;vertical-align:text-bottom;margin-left:1px;animation:blk 1s steps(1) infinite}
+@keyframes blk{50%{opacity:0}}
+.hlt{background:#99c9ff;color:inherit}
+.bx.sel{border:1px solid #8a8a8a;border-style:solid;background:transparent}
+.bx{border:1px dashed transparent}.bx:hover{border-color:#b0b0b0}
+.dlg.sa{width:min(500px,100%)}
+.sa-addr{border:1.5px solid #bbb;border-radius:4px;padding:4px 8px;font-size:13px;font-weight:700;background:#fff;margin-bottom:6px;color:#333}.sa-addr span{margin-left:8px}
+.sa-tree{border:1.5px solid #bbb;background:#fff;height:150px;overflow-y:auto;margin-bottom:8px}
+.sa-tree .tr{padding:4px 10px;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap}.sa-tree .tr:hover{background:#e8f1ff}.sa-tree .tr.on{background:#cce4ff}
+.sa-row{display:flex;gap:8px;align-items:center;margin:5px 0}.sa-row label{width:96px;font-weight:700;font-size:13px}.sa-row #ppFn{flex:1;font-size:15px;border-width:2px;border-radius:4px;padding:4px 8px}.sa-type{font-size:13px;color:#555;font-weight:600}
+/* File Explorer */
+.fxapp{background:#fff}.fxapp .pp-title.fxt{background:#fff;color:#222;border-bottom:1px solid #ddd}.fxapp .pp-wc i.x{color:#222}
+.fxapp .pp-tabs button.ft{background:#1979ca}.fxapp .pp-tabs button.on{border-bottom-color:#1979ca;color:#1979ca}
+.fx-bar{background:#fff;border-top:1px solid #e1e1e1}
+.fx-bar button.dis{opacity:.4}
+.fx-addr{display:flex;align-items:center;gap:2px;white-space:nowrap;overflow:hidden}.fx-addr .chev{font-style:normal;color:#888;padding:0 3px}.crumb{padding:1px 4px;border-radius:3px}.crumb:hover{background:#e5f1fb;text-decoration:none;color:inherit}
+.fx-nav{background:#fff;border-right:1px solid #e5e5e5;width:176px}.nvh{font-weight:800;font-size:13px;padding:8px 6px 3px;color:#444}.nv{font-size:13.5px;border-radius:2px}.nv.on{background:#cce8ff}.nv:hover{background:#e5f3ff}
+.fxi{width:104px}.fxi .ic{display:grid;place-items:center;height:48px}.fxi.sel{background:#cce8ff;border-color:#99d1ff}.fxi:hover{background:#e5f3ff}
+.fx-status{display:flex;justify-content:space-between;background:#fff;border-top:1px solid #ddd;font-weight:600}
+.fx-main{background:#fff}.fxempty{color:#777}
+#fxCtx .dsb{color:#222;opacity:.85}#fxCtx{min-width:210px}#fxCtx .sub{padding-left:26px}
+.sim.fx .sim-task .fx-mouse{margin-left:auto}
+/* thanh tác vụ giả */
+.tsearch{margin-left:8px;border:2px solid #b8b0d8;background:#fff;border-radius:6px;padding:4px 12px;font-size:13px;font-weight:600;color:#888;min-width:160px}
+.ticons{display:flex;gap:4px;margin-left:8px;font-size:18px}
+@media(max-width:700px){.tsearch{display:none}.fx-nav{width:100px}.pp-wc{display:none}.pp-tt{font-size:11px}}
+/* chế độ kiểm tra */
+.testbar{display:flex;gap:12px;align-items:center;justify-content:space-between;width:100%;flex-wrap:wrap}.testbar .tb-t{flex:1;font-weight:700;font-size:14.5px;min-width:200px}
+.sim-hint:has(.testbar){background:#eaf2ff}
+.test-wrap{max-width:820px;margin:0 auto;padding:18px 14px 50px}
+.test-h{text-align:center;margin-bottom:14px}.test-h h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px)}.test-h p{margin:0;font-weight:700;color:var(--ink2)}
+.test-card{background:#fff;border:4px solid var(--ink);border-radius:22px;padding:16px;margin:14px 0;box-shadow:0 6px 0 var(--ink)}
+.tc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.tchip{font-weight:800;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:2px 12px;background:#eee9ff;color:var(--ink2)}.tchip.ok{background:#c9f7dc;color:#14935f}.tchip.part{background:#ffe8a8;color:#8a5a00}
+.tc-items{margin:6px 0 12px;padding-left:22px;font-weight:700}.tc-items li{margin:6px 0}
+.tres{list-style:none;padding:0;margin:8px 0 12px;text-align:left}.tres li{padding:5px 10px;border-radius:10px;margin:4px 0;font-weight:700}.tres li.ok{background:#d9f7e6;color:#14935f}.tres li.no{background:#ffe1e5;color:#c0243f}
+#homeLink{position:fixed;left:8px;bottom:8px;z-index:60;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:4px 12px;font-weight:900;font-size:13px;text-decoration:none;box-shadow:0 3px 0 var(--ink);opacity:.92}
+#homeLink:hover{background:#ffe9a8}
+body[data-scr="s-battle"] #homeLink,.testmode #homeLink{display:none}
 @media(max-width:560px){.sim-hero{width:54px}.dicon{width:72px;font-size:11px}.dicon .ic{font-size:32px}.sim-say{font-size:14px}.sim-top>b{font-size:15px}}
 
 @media(min-width:960px){
@@ -424,7 +493,9 @@ details.notes summary{font-weight:800;cursor:pointer;font-size:18px}
   <section id="s-battle" class="screen"></section>
   <section id="s-result" class="screen"></section>
   <section id="s-cert" class="screen"></section>
+  <section id="s-test" class="screen"></section>
 </div>
+<a id="homeLink" href="index.html" title="Về trang chủ">🏠 Trang chủ</a>
 <div id="modal"></div>
 <div id="fx"></div>
 <div id="toast"></div>
@@ -631,7 +702,7 @@ function say(who,text,ms=1700){const b=$(who==='hero'?'#heroB':'#monB');if(!b)re
 function speak(t){try{if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='vi-VN';u.rate=.9;speechSynthesis.speak(u);}catch(e){}}
 
 /* ================= ĐIỀU HƯỚNG ================= */
-function show(id){$$('.screen').forEach(s=>s.classList.remove('active'));const el=$('#'+id);el.classList.add('active');window.scrollTo(0,0);try{speechSynthesis.cancel()}catch(e){}}
+function show(id){document.body.dataset.scr=id;$$('.screen').forEach(s=>s.classList.remove('active'));const el=$('#'+id);el.classList.add('active');window.scrollTo(0,0);try{speechSynthesis.cancel()}catch(e){}}
 function openModal(html){const m=$('#modal');m.innerHTML=`<div class="mbox">${html}</div>`;m.classList.add('on');}
 function closeModal(){$('#modal').classList.remove('on');$('#modal').innerHTML='';}
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
@@ -867,28 +938,61 @@ async function bossWin(){
   renderResult({w,stars,bonus,gained:cur.gained+bonus,first,boss:true});
 }
 
-/* ================= POWERPOINT ẢO (mô phỏng phần thực hành) ================= */
+/* ================= CHẾ ĐỘ KIỂM TRA (chỉ thực hành, không gợi ý) ================= */
+const TESTMODE=/[?&]kiemtra/.test(location.search);
+const TEST={res:{},cur:null};
+if(TESTMODE)document.documentElement.classList.add('testmode');
+const testBar=extra=>`<div class="testbar"><div class="tb-t">📝 <b>Chế độ kiểm tra</b> – em tự thao tác theo đề bài, không có gợi ý.</div>${extra||''}<button class="btn green" data-x="submit">✔ Nộp bài</button></div>`;
+function simTestSteps(){
+  if(typeof SIM!=='undefined'&&SIM)return SIM.def.steps.map((s,k)=>[s[1],!!(SIM.fin||k<SIM.i)]);
+  if(typeof PP!=='undefined'&&PP)return PP.def.steps.map((s,k)=>[s[1],!!s[2](PP)]);
+  if(typeof FX!=='undefined'&&FX)return FXSTEPS.map(s=>[s[1],!!s[2]()]);
+  return null;
+}
+function simTestClose(){
+  if(typeof SIM!=='undefined'&&SIM)return closeSim(false);
+  if(typeof PP!=='undefined'&&PP)return closePpt(false);
+  if(typeof FX!=='undefined'&&FX)return closeFx(false);
+}
+function testSubmitNow(){
+  const st=simTestSteps();if(!st)return;simTestClose();TEST.res[TEST.cur]=st;renderTest();
+  const ok=st.filter(x=>x[1]).length,all=ok===st.length;
+  all?SFX.win():SFX.coin();
+  openModal(`<button class="iconbtn sm close" data-a="closeModal">✖</button><h3>${all?'🎉 Làm tốt lắm!':'📝 Kết quả bài làm'}</h3><p style="font-weight:800">Đạt <b>${ok}/${st.length}</b> yêu cầu.</p><ul class="tres">${st.map(x=>`<li class="${x[1]?'ok':'no'}">${x[1]?'✔':'✘'} ${esc(x[0])}</li>`).join('')}</ul><div class="row" style="justify-content:center"><button class="btn green" data-a="closeModal">Đóng</button></div>`);
+}
+document.addEventListener('click',e=>{if(e.target.closest('[data-x=submit]'))testSubmitNow();});
+function renderTest(){
+  const el=$('#s-test'),g=(document.title.match(/Lớp (\d)/)||[])[1]||'';
+  const labs=DATA.ex.map((e,i)=>[e,i]).filter(x=>x[0].kind==='lab');
+  el.innerHTML=`<div class="test-wrap"><div class="test-h"><h1>📝 Kiểm tra thực hành – Tin học lớp ${g}</h1><p>Em làm bài trên <b>máy tính ảo</b> theo đúng đề bài. Phần này <b>không có hướng dẫn</b>. Làm xong bấm <b>“Nộp bài”</b> để xem kết quả.</p></div>
+  ${labs.map(([e,i])=>{const r=TEST.res[i],ok=r?r.filter(x=>x[1]).length:0;return `<article class="test-card"><div class="tc-top"><span class="qnum boss">${esc(e.label)}</span>${r?`<span class="tchip ${ok===r.length?'ok':'part'}">${ok===r.length?'✔ Hoàn thành':'Đạt '+ok+'/'+r.length}</span>`:'<span class="tchip">Chưa làm</span>'}</div>
+   <div class="qtext">${esc(e.intro)}</div>${e.items.length?`<ol class="tc-items">${e.items.map(t=>`<li>${esc(t.replace(/^\d+\.\s*/,''))}</li>`).join('')}</ol>`:''}
+   <button class="btn orange" data-a="testOpen" data-v="${i}">${r?'🔁 Làm lại trên máy tính ảo':'🖥️ Làm bài trên máy tính ảo'}</button></article>`}).join('')}</div>`;
+}
+
+/* ================= WORD / POWERPOINT ẢO (mô phỏng phần thực hành) ================= */
 const PCOL={black:['#111','Đen (Black)'],red:['#e02020','Đỏ (Red)'],blue:['#1e5cff','Xanh dương (Blue)'],darkblue:['#0b2a7a','Xanh đậm (Dark Blue)'],green:['#1a9b4a','Xanh lá (Green)']};
-const PFONTS=['Calibri','Times New Roman','Arial','Comic Sans MS','Tahoma'],PSIZES=[10,11,12,14,16,18,20,24,28,32,36,40,44,48,54];
+const PFONTS=['Calibri','Times New Roman','Arial','Comic Sans MS','Tahoma'],PSIZES=[8,9,10,11,12,14,16,18,20,24,28,32,36,40,44,48,54,60];
 const mkBox=(txt,size)=>({txt:txt||'',raw:null,f:{font:'Calibri',size:size,b:0,i:0,u:0,color:'black',bul:0,al:'l'}});
 const mkSlide=(t,b,pic)=>({t:mkBox(t,44),b:mkBox(b,24),pic:pic||''});
 const TG=n=>PP.slides[n];
 const PPDEF={
  1:{app:'word',title:'Bài 2',file:'QueHuong',files:['QueHuong','TruongEm'],open:false,pics:[],okdir:'vb',dirErr:'Em chưa chọn đúng thư mục VAN BAN trong HOC TAP LOP 5 (ổ D:) nhé!',
-  dirs:[['doc','📁 Documents'],['d','💽 D:\\'],['hl','📁 D:\\HOC TAP LOP 5'],['vb','📁 D:\\HOC TAP LOP 5\\VAN BAN'],['ha','📁 D:\\HOC TAP LOP 5\\HINH ANH']],
+  dirs:[['doc','Documents',0,'This PC › Documents'],['desk','Desktop',0,'This PC › Desktop'],['C','Local Disk (C:)',0,'This PC › Local Disk (C:)'],['D','Data (D:)',0,'This PC › Data (D:)'],['hl','HOC TAP LOP 5',1,'This PC › Data (D:) › HOC TAP LOP 5'],['vb','VAN BAN',2,'This PC › Data (D:) › HOC TAP LOP 5 › VAN BAN'],['ha','HINH ANH',2,'This PC › Data (D:) › HOC TAP LOP 5 › HINH ANH']],
   slides:()=>[{t:mkBox('',12),b:mkBox('',12),pic:''}],
-  steps:[['uni','Bật Unikey tiếng Việt (V)',P=>P.uniUsed],['tx','Gõ tiêu đề + 2 câu văn',P=>{const s=P.slides[0];return s.t.txt.trim()&&s.b.txt.trim().length>8}],['dv','Gõ có dấu tiếng Việt',P=>ppDiacritic()],['wb','Tiêu đề: in đậm (B)',P=>P.slides[0].t.f.b],['ws','Cỡ chữ 16',P=>P.slides[0].t.f.size===16],['wc','Màu chữ xanh dương',P=>P.slides[0].t.f.color==='blue'],['wa','Căn giữa (Center)',P=>P.slides[0].t.f.al==='c'],['sv','Lưu QueHuong vào VAN BAN',P=>P.saved&&!P.dirty]]}
+  steps:[['uni','Bật Unikey tiếng Việt (V)',P=>P.uniUsed],['tx','Gõ tiêu đề + 2 câu văn',P=>{const s=P.slides[0];return s.t.txt.trim()&&s.b.txt.trim().length>8}],['dv','Gõ có dấu tiếng Việt',P=>ppDiacritic()],['wb','Tiêu đề: in đậm (B)',P=>P.slides[0].t.f.b],['ws','Cỡ chữ 16',P=>P.slides[0].t.f.size===16],['wc','Màu chữ xanh dương',P=>P.slides[0].t.f.color==='blue'],['wa','Căn giữa (Center)',P=>P.slides[0].t.f.al==='c'],['sv','Lưu QueHuong vào VAN BAN',P=>P.saved&&!P.dirty&&P.okSave!==false]]}
 };
 const PHINT={
  uni:'Nháy vào chữ E ở góc phải thanh dưới (Unikey) để chuyển sang V – gõ tiếng Việt.',
- tx:'Nháy chọn dòng tiêu đề, gõ tiêu đề; rồi nháy chọn đoạn văn, gõ 2 câu ngắn giới thiệu quê hương hoặc trường em. Telex: ee→ê, oo→ô, ow→ơ, dd→đ; s/f/r/x/j là dấu.',
+ tx:'Nháy chọn dòng tiêu đề rồi gõ trực tiếp trên trang; sau đó nháy vào đoạn văn và gõ 2 câu ngắn giới thiệu quê hương hoặc trường em. Telex: ee→ê, oo→ô, ow→ơ, dd→đ; s/f/r/x/j là dấu.',
  dv:'Nhớ gõ tiếng Việt có dấu nhé! Ví dụ Telex: "Truowngf" → Trường, "Quee huowng" → Quê hương.',
- wb:'Nháy chọn dòng tiêu đề rồi nhấn nút B (Bold – in đậm) trong nhóm Font.',
+ wb:'Nháy chọn dòng tiêu đề (nháy đúp để bôi đen) rồi nhấn nút B (Bold – in đậm) trong nhóm Font, hoặc Ctrl+B.',
  ws:'Tiêu đề đang chọn: ở ô Font Size (cỡ chữ) chọn số 16.',
- wc:'Ở ô Font Color (chữ A có màu) chọn màu Xanh dương (Blue).',
- wa:'Nhấn nút Center (căn giữa) trong nhóm Paragraph.',
+ wc:'Ở ô Font Color (chữ A có gạch màu) chọn màu Xanh dương (Blue).',
+ wa:'Nhấn nút Center (căn giữa) trong nhóm Paragraph, hoặc Ctrl+E.',
  sv:'Nhấn nút Save 💾 (hoặc Ctrl + S), chọn thư mục VAN BAN trong HOC TAP LOP 5 ở ổ D:, đặt tên QueHuong (hoặc TruongEm) rồi nhấn Save.'
 };
+
 let PP=null;
 const ppDone=k=>PP.def.steps[k][2](PP);
 const ppTyped=()=>{const s=PP.slides;return s.length>=4&&s[0].t.txt.trim()&&s[0].b.txt.trim()&&s[1].b.txt.trim()&&s[3].b.txt.trim();};
@@ -924,25 +1028,35 @@ function telexWord(w){
   return out.join('');
 }
 const telex=s=>s.split(/(\s+)/).map(p=>/^\s*$/.test(p)?p:telexWord(p)).join('');
+/* Biểu tượng SVG nhỏ */
+const alIcon=k=>{const W={l:[16,11,16,11],c:[16,10,16,10],r:[16,11,16,11],j:[16,16,16,16]}[k],X=W.map(w=>k==='c'?(16-w)/2:k==='r'?16-w:0);return `<svg width="18" height="16" viewBox="0 0 16 14" aria-hidden="true">${W.map((w,i)=>`<rect x="${X[i]}" y="${i*3.6+.5}" width="${w}" height="1.8" fill="#333"/>`).join('')}</svg>`;};
+const icPaste='<svg width="26" height="28" viewBox="0 0 26 28"><rect x="3" y="5" width="16" height="20" rx="2" fill="#e8b34a" stroke="#8a6410"/><rect x="7" y="2" width="8" height="5" rx="1" fill="#999" stroke="#555"/><rect x="11" y="10" width="13" height="15" rx="1" fill="#fff" stroke="#4a6fd0"/></svg>';
+const icNew='<svg width="30" height="26" viewBox="0 0 30 26"><rect x="2" y="3" width="26" height="20" rx="2" fill="#fff" stroke="#c43e1c" stroke-width="2"/><rect x="2" y="3" width="26" height="5" fill="#c43e1c"/><path d="M15 11v9M10.5 15.5h9" stroke="#c43e1c" stroke-width="2.4"/></svg>';
 /* Giao diện */
 function openPpt(idx){
-  const def=PPDEF[idx];if(!def)return;
-  PP={idx,def,word:def.app==='word',slides:def.slides(),cur:0,sel:null,uni:false,uniUsed:false,saved:false,dirty:false,name:def.open?def.file:'Document1',tab:'home',dlg:null,msg:'',bad:false,fin:false,dir:'',err:''};
+  const def=PPDEF[idx];if(!def)return;const W=def.app==='word';
+  PP={idx,def,word:W,slides:def.slides(),cur:0,sel:null,hl:null,uni:false,uniUsed:false,saved:false,dirty:false,name:def.open?def.file:(W?'Document1':'Presentation1'),tab:'home',dlg:null,msg:'',bad:false,fin:false,dir:'',err:'',okSave:undefined};
   const o=document.createElement('div');o.id='sim';o.className='sim ppt';
-  o.innerHTML=`<div class="sim-top"><b>🖥️ ${def.app==='word'?'Word':'PowerPoint'} ảo – ${def.title}</b><div class="sim-steps" id="ppSteps"></div><button class="btn ghost" data-p="exit" style="padding:4px 12px;font-size:15px">✖ Thoát</button></div>
-  <div class="pp-app"><div class="pp-title"><span class="pp-logo">${def.app==='word'?'W':'P'}</span><span id="ppName"></span><span class="pp-qs"><button data-p="save" title="Save (Ctrl+S)" aria-label="Save">💾</button></span></div>
+  o.innerHTML=`<div class="sim-top"><b>🖥️ ${W?'Word':'PowerPoint'} ảo – ${def.title}</b><div class="sim-steps" id="ppSteps"></div><button class="btn ghost" data-p="exit" style="padding:4px 12px;font-size:15px">✖ Thoát</button></div>
+  <div class="pp-app ${W?'word':'ppt'}"><div class="pp-title"><span class="pp-logo">${W?'W':'P'}</span><span class="pp-qs"><button data-p="save" title="Save (Ctrl+S)" aria-label="Save">💾</button><button data-p="noop" title="Undo">↶</button><button data-p="noop" title="Redo">↷</button></span><span class="pp-tt" id="ppName"></span><span class="pp-wc"><i>–</i><i>▢</i><i class="x">✕</i></span></div>
    <div class="pp-tabs" id="ppTabs"></div><div class="pp-rib" id="ppRib"></div>
    <div class="pp-main"><div class="pp-thumbs" id="ppThumbs"></div>
-    <div class="pp-stage"><div class="pp-slide" id="ppSlide"></div>
-     <div class="pp-edit"><label id="ppEL"></label><textarea id="ppTA" rows="2" placeholder="Nháy chọn một ô chữ trên trang chiếu rồi gõ vào đây" aria-label="Gõ chữ"></textarea></div></div></div></div>
-  <div class="sim-task"><div class="tray" style="margin-right:auto"><span>${def.app==='word'?'📝 Word':'📊 PowerPoint'}</span></div><div class="tray"><button class="unik" id="ppUni" data-p="uni" title="Unikey: nháy để đổi E/V">E</button><span>🔊</span><span>📶</span><span id="simClock"></span></div></div>
+    <div class="pp-stage"><div class="ruler" id="ppRuler"></div><div class="pp-slide" id="ppSlide"></div>${W?'':'<div class="pp-notes">Click to add notes <small>(Nhấn để thêm ghi chú)</small></div>'}
+     <div class="pp-edit"><label id="ppEL"></label><textarea id="ppTA" rows="2" aria-label="Gõ chữ" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></div></div></div>
+   <div class="pp-status" id="ppStatus"></div></div>
+  <div class="sim-task"><div class="tray" style="margin-right:auto"><span>${W?'📝 Word':'📊 PowerPoint'}</span></div><div class="tray"><button class="unik" id="ppUni" data-p="uni" title="Unikey: nháy để đổi E/V">E</button><span>🔊</span><span>📶</span><span id="simClock"></span></div></div>
   <div class="sim-hint" id="simHint"></div><div id="ppDlgW"></div>`;
   document.body.appendChild(o);document.body.style.overflow='hidden';
   const tick=()=>{const c=$('#simClock');if(c){const d=new Date();c.textContent=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');}};tick();PP.clk=setInterval(tick,20000);
   o.addEventListener('click',e=>{const ds=e.target.closest('[data-p]');if(!ds)return;const f=PA[ds.dataset.p];if(f)f(ds,e);});
+  o.addEventListener('dblclick',e=>{const bx=e.target.closest('.bx');if(bx&&PP){PP.hl=bx.dataset.v;ppRenderSlide();}});
   o.addEventListener('change',e=>{const t=e.target.closest('[data-pc]');if(t)ppFmt(t.dataset.pc,t.dataset.pc==='size'?+t.value:t.value);});
   $('#ppTA').addEventListener('input',ppInput);
-  PP.key=e=>{if(!PP)return;if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();PA.save();}else if(e.key==='Escape'&&PP.dlg){PP.dlg=null;ppRender();}};
+  PP.key=e=>{if(!PP)return;const k=e.key.toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&k==='s'){e.preventDefault();PA.save();}
+    else if((e.ctrlKey||e.metaKey)&&'biu'.includes(k)&&k.length===1&&!PP.dlg){e.preventDefault();ppFmt(k);}
+    else if((e.ctrlKey||e.metaKey)&&k==='e'&&PP.word&&!PP.dlg){e.preventDefault();ppFmt('al','c');}
+    else if(e.key==='Escape'&&PP.dlg){PP.dlg=null;ppRender();}};
   document.addEventListener('keydown',PP.key);
   if(def.open)ppSay('Tệp "'+def.file+'" đã được mở sẵn cho em. Làm theo các yêu cầu của đề nhé!');
   ppRender();
@@ -954,45 +1068,58 @@ function closePpt(done){
 }
 const curBox=()=>PP.sel?PP.slides[PP.cur][PP.sel]:null;
 const boxName=()=>PP.sel&&PP.word?(PP.sel==='t'?'Dòng tiêu đề':'Đoạn văn'):PP.sel?`Trang ${PP.cur+1} – ${PP.sel==='t'?'Tiêu đề':(PP.cur===2||PP.slides[PP.cur].pic?'Chú thích / nội dung':(PP.cur===0?'Dòng phụ (Họ tên, Lớp)':'Nội dung'))}`:'';
-function ppSay(t,bad){if(!PP)return;PP.msg=t||'';PP.bad=!!bad;if(bad)SFX.bad();ppHint();}
+function ppSay(t,bad){if(!PP||TESTMODE)return;PP.msg=t||'';PP.bad=!!bad;if(bad)SFX.bad();ppHint();}
 function ppInput(){
-  const b=curBox();if(!b)return;const ta=$('#ppTA'),nv=ta.value,prev=b.txt;
+  const b=curBox();if(!b)return;const ta=$('#ppTA'),nv=ta.value,prev=b.txt;PP.hl=null;
   if(b.raw===null)b.raw=prev;
   if(nv.startsWith(prev)&&nv.length>=prev.length)b.raw+=nv.slice(prev.length);
   else if(nv.length<prev.length&&prev.startsWith(nv)){const tgt=nv.length;b.raw=b.raw.slice(0,-1);while(b.raw&&(PP.uni?telex(b.raw):b.raw).length>tgt)b.raw=b.raw.slice(0,-1);}
   else b.raw=nv;
-  b.txt=PP.uni?telex(b.raw):b.raw;ta.value=b.txt;PP.dirty=true;PP.saved=PP.saved&&false;
-  PP.msg='';ppRenderSlide();ppSteps();ppHint();ppName();
+  b.txt=PP.uni?telex(b.raw):b.raw;ta.value=b.txt;PP.dirty=true;PP.saved=false;
+  PP.msg='';ppRenderSlide();ppSteps();ppHint();ppName();ppStatus();ppThumbs();
 }
 function ppFmt(k,v){
   const b=curBox();if(!b){ppSay('Em hãy nháy chọn (bôi đen) ô chữ trên trang chiếu trước, rồi mới định dạng nhé!',1);ppRibbon();return;}
   if(k==='b'||k==='i'||k==='u'||k==='bul')b.f[k]=b.f[k]?0:1;else b.f[k]=v;
-  PP.dirty=true;PP.msg='';SFX.click();ppRender();
+  PP.dirty=true;PP.saved=false;PP.msg='';SFX.click();ppRender();
 }
-function ppName(){const n=$('#ppName');if(n)n.textContent=PP.name+(PP.name&&(PP.saved||PP.def.open)?'':'')+(PP.word?' - Word':' - PowerPoint')+(PP.dirty?' •':'');}
-function ppRender(){ppName();ppTabs();ppRibbon();ppThumbs();ppRenderSlide();ppEdit();ppSteps();ppHint();ppDlg();const u=$('#ppUni');if(u){u.textContent=PP.uni?'V':'E';u.classList.toggle('v',PP.uni);}}
-function ppTabs(){$('#ppTabs').innerHTML=['file','home','insert'].map(t=>`<button class="${PP.tab===t?'on':''} ${t==='file'?'ft':''}" data-p="tab" data-v="${t}">${t==='file'?'File':t==='home'?'Home':'Insert'}</button>`).join('');}
+function ppName(){const n=$('#ppName');if(n)n.textContent=PP.name+(PP.word?'.docx':'.pptx')+' - '+(PP.word?'Word':'PowerPoint')+(PP.dirty?' •':'');}
+function ppStatus(){
+  const s=$('#ppStatus');if(!s)return;
+  if(PP.word){const w=PP.slides[0],n=(w.t.txt+' '+w.b.txt).trim().split(/\s+/).filter(Boolean).length;s.innerHTML=`<span>Page 1 of 1</span><span>${n} word${n===1?'':'s'}</span><span>Vietnamese</span><span class="zm">－ ▬▬▬●▬▬ ＋ 100%</span>`;}
+  else s.innerHTML=`<span>Slide ${PP.cur+1} of ${PP.slides.length}</span><span>Vietnamese</span><span>Notes</span><span class="zm">－ ▬▬▬●▬▬ ＋ 62%</span>`;
+}
+function ppRender(){ppName();ppTabs();ppRibbon();ppThumbs();ppRenderSlide();ppEdit();ppSteps();ppHint();ppDlg();ppStatus();const u=$('#ppUni');if(u){u.textContent=PP.uni?'V':'E';u.classList.toggle('v',PP.uni);}}
+function ppTabs(){const L=PP.word?[['file','File'],['home','Home'],['insert','Insert'],['design','Design'],['layout','Layout'],['refs','References'],['review','Review'],['view','View']]:[['file','File'],['home','Home'],['insert','Insert'],['design','Design'],['trans','Transitions'],['anim','Animations'],['show','Slide Show'],['review','Review'],['view','View']];
+  $('#ppTabs').innerHTML=L.map(t=>`<button class="${PP.tab===t[0]?'on':''} ${t[0]==='file'?'ft':''}" data-p="tab" data-v="${t[0]}">${t[1]}</button>`).join('');}
 function ppRibbon(){
-  const b=curBox(),f=b?b.f:null,on=x=>f&&f[x]?'on':'';
+  const b=curBox(),f=b?b.f:null,on=x=>f&&f[x]?'on':'',W=PP.word;
+  const grp=(cap,inner)=>`<div class="rg"><div class="rbody">${inner}</div><div class="cap">${cap}</div></div>`;
+  const dis=(ic,t)=>`<button class="dis" data-p="noop" title="${t}">${ic}</button>`;
   let h='';
   if(PP.tab==='home'){
-    h=`<div class="rg"><div class="rr"><select data-pc="font" aria-label="Font">${PFONTS.map(x=>`<option ${f&&f.font===x?'selected':''}>${x}</option>`).join('')}</select><select data-pc="size" aria-label="Font Size" style="width:58px">${PSIZES.map(x=>`<option ${f&&f.size===x?'selected':''}>${x}</option>`).join('')}</select></div>
-      <div class="rr"><button class="${on('b')}" data-p="fb" title="Bold"><b>B</b></button><button class="${on('i')}" data-p="fi" title="Italic"><i>I</i></button><button class="${on('u')}" data-p="fu" title="Underline"><u>U</u></button>
-      <label class="fc">A <select data-pc="color" aria-label="Font Color">${Object.keys(PCOL).map(k=>`<option value="${k}" ${f&&f.color===k?'selected':''}>${PCOL[k][1]}</option>`).join('')}</select></label></div><div class="cap">Font <small>(Phông chữ)</small></div></div>
-     ${PP.word?`<div class="rg"><div class="rr"><button class="${f&&f.al==='l'?'on':''}" data-p="fal" data-v="l" title="Align Left">⇤ Left</button><button class="${f&&f.al==='c'?'on':''}" data-p="fal" data-v="c" title="Center">≡ Center</button><button class="${f&&f.al==='r'?'on':''}" data-p="fal" data-v="r" title="Align Right">⇥ Right</button></div><div class="cap">Paragraph <small>(Đoạn văn)</small></div></div>`:`<div class="rg"><div class="rr"><button class="wide ${on('bul')}" data-p="fbul" title="Bullets">☰ • Bullets</button></div><div class="cap">Paragraph <small>(Đoạn văn)</small></div></div>
-     <div class="rg"><div class="rr"><button class="wide" data-p="newslide">➕ New Slide</button></div><div class="cap">Slides <small>(Trang chiếu)</small></div></div>`}`;
+    h=grp('Clipboard',`<button class="big" data-p="noop" title="Paste"><span>${icPaste}</span>Paste</button><div class="col">${dis('✂ Cut','Cut')}${dis('⧉ Copy','Copy')}</div>`)
+     +(W?'':grp('Slides',`<button class="big" data-p="newslide" title="New Slide"><span>${icNew}</span>New Slide</button>`))
+     +grp('Font',`<div class="rr"><select data-pc="font" aria-label="Font">${PFONTS.map(x=>`<option ${f&&f.font===x?'selected':''}>${x}</option>`).join('')}</select><select data-pc="size" aria-label="Font Size" style="width:58px">${PSIZES.map(x=>`<option ${f&&f.size===x?'selected':''}>${x}</option>`).join('')}</select></div>
+      <div class="rr"><button class="${on('b')}" data-p="fb" title="Bold (Ctrl+B)"><b>B</b></button><button class="${on('i')}" data-p="fi" title="Italic (Ctrl+I)"><i>I</i></button><button class="${on('u')}" data-p="fu" title="Underline (Ctrl+U)"><u>U</u></button>
+      <label class="fc" title="Font Color"><span class="A" style="border-bottom-color:${f?PCOL[f.color][0]:'#e02020'}">A</span><select data-pc="color" aria-label="Font Color">${Object.keys(PCOL).map(k=>`<option value="${k}" ${f&&f.color===k?'selected':''}>${PCOL[k][1]}</option>`).join('')}</select></label></div>`)
+     +grp('Paragraph',`<div class="rr"><button class="${on('bul')}" data-p="fbul" title="Bullets">☰• Bullets</button>${dis('1☰','Numbering')}</div>
+      <div class="rr"><button class="${f&&f.al==='l'?'on':''}" data-p="fal" data-v="l" title="Align Left">${alIcon('l')}</button><button class="${f&&f.al==='c'?'on':''}" data-p="fal" data-v="c" title="Center (Ctrl+E)">${alIcon('c')}</button><button class="${f&&f.al==='r'?'on':''}" data-p="fal" data-v="r" title="Align Right">${alIcon('r')}</button>${dis(alIcon('j'),'Justify')}</div>`)
+     +(W?grp('Styles',`<div class="sty"><span class="on">AaBbCc<small>Normal</small></span><span>AaBbCc<small>No Spac…</small></span><span class="h">AaBbCc<small>Heading 1</small></span></div>`):grp('Drawing',`<div class="rr">${dis('▭','Shapes')}${dis('◯','Shapes')}${dis('△','Shapes')}</div>`));
   }else if(PP.tab==='insert'){
-    h=`<div class="rg"><div class="rr"><button class="wide ${PP.word?'dis':''}" data-p="pics" ${PP.word?'disabled':''}>🖼️ Pictures</button><button class="wide dis" disabled>📊 Chart</button><button class="wide dis" disabled>▦ Table</button></div><div class="cap">Images <small>(Hình ảnh)</small></div></div>`;
-  }else{
-    h=`<div class="rg"><div class="rr"><button class="wide" data-p="save">💾 Save <small>(Lưu)</small></button><button class="wide" data-p="saveas">📁 Save As <small>(Lưu thành)</small></button><button class="wide dis" disabled>📂 Open</button></div><div class="cap">File <small>(Tệp)</small></div></div>`;
-  }
+    h=grp('Images',`<button class="big ${W?'dis':''}" data-p="pics" ${W?'':''} title="Pictures"><span style="font-size:26px">🖼️</span>Pictures</button>${dis('🌐 Online','Online Pictures')}`)
+     +grp('Illustrations',`<div class="rr">${dis('▭ Shapes','Shapes')}${dis('📊 Chart','Chart')}</div>`)+grp('Tables',`<div class="rr">${dis('▦ Table','Table')}</div>`)+grp('Text',`<div class="rr">${dis('🅰 Text Box','Text Box')}${dis('Ω Symbol','Symbol')}</div>`);
+  }else if(PP.tab==='file'){
+    h=`<div class="rg"><div class="rbody"><button class="bigw" data-p="save">💾 Save <small>(Lưu)</small></button><button class="bigw" data-p="saveas">📁 Save As <small>(Lưu thành)</small></button><button class="bigw dis" data-p="noop">📂 Open</button><button class="bigw dis" data-p="noop">🖨️ Print</button><button class="bigw dis" data-p="noop">✖ Close</button></div><div class="cap">File</div></div>`;
+  }else h=`<div class="rg" style="flex:1"><div class="rbody" style="color:#9a93b8;font-weight:700;align-items:center">Nhóm lệnh này không cần dùng trong bài thực hành.</div><div class="cap">&nbsp;</div></div>`;
   $('#ppRib').innerHTML=h;
 }
-function ppThumbs(){if(PP.word){$('#ppThumbs').style.display='none';return;}$('#ppThumbs').innerHTML=PP.slides.map((s,k)=>`<div class="th ${k===PP.cur?'on':''}" data-p="thumb" data-v="${k}"><i>${k+1}</i><div>${esc((s.t.txt||'').slice(0,16))||'&nbsp;'}</div></div>`).join('');}
+function ppThumbs(){const t=$('#ppThumbs');if(PP.word){t.style.display='none';return;}t.innerHTML=PP.slides.map((s,k)=>`<div class="th ${k===PP.cur?'on':''}" data-p="thumb" data-v="${k}"><i>${k+1}</i><div class="mini">${esc((s.t.txt||'').slice(0,18))||'&nbsp;'}${s.pic?` ${s.pic}`:''}</div></div>`).join('');}
 function boxStyle(b){const f=b.f;return `font-family:${f.font},sans-serif;font-size:calc(var(--k,.5)*${f.size}px);font-weight:${f.b?800:400};font-style:${f.i?'italic':'normal'};text-decoration:${f.u?'underline':'none'};text-align:${f.al==='c'?'center':f.al==='r'?'right':'left'};color:${PCOL[f.color][0]}`;}
 function boxHtml(b,key,ph){
-  const lines=(b.txt||'').split('\n'),emp=!b.txt.trim();
-  return `<div class="bx ${key} ${PP.sel===key?'sel':''}" data-p="box" data-v="${key}" style="${boxStyle(b)}">${emp?`<span class="ph">${ph}</span>`:lines.map(l=>b.f.bul?`<div class="bl">• ${esc(l)}</div>`:`<div>${esc(l)||'&nbsp;'}</div>`).join('')}</div>`;
+  const lines=(b.txt||'').split('\n'),emp=!b.txt.trim(),sel=PP.sel===key,hl=PP.hl===key&&!emp,car=sel&&!hl?'<span class="caret"></span>':'';
+  const inner=emp?`<span class="ph">${ph}</span>${car}`:lines.map((l,k)=>{const last=k===lines.length-1;const t=esc(l)||'&nbsp;';return `<div class="${b.f.bul?'bl':''}">${b.f.bul?'• ':''}${hl?`<span class="hlt">${t}</span>`:t}${last?car:''}</div>`}).join('');
+  return `<div class="bx ${key} ${sel?'sel':''}" data-p="box" data-v="${key}" style="${boxStyle(b)}">${inner}</div>`;
 }
 function ppRenderSlide(){
   const s=PP.slides[PP.cur],el=$('#ppSlide');if(!el)return;
@@ -1000,14 +1127,17 @@ function ppRenderSlide(){
   el.className='pp-slide '+lay;
   el.innerHTML=boxHtml(s.t,'t',PP.word?'Gõ dòng tiêu đề ở đây':'Click to add title <small>(Nhấn để thêm tiêu đề)</small>')+(s.pic?`<div class="pimg">${s.pic}</div>`:'')+boxHtml(s.b,'b',PP.word?'Gõ đoạn văn ở đây':PP.cur===0?'Click to add subtitle':s.pic?'Click to add caption':'Click to add text <small>(Nhấn để thêm nội dung)</small>');
   el.style.setProperty('--k',(el.clientWidth||480)/(PP.word?595:960));
+  const r=$('#ppRuler');if(r)r.style.display=PP.word?'block':'none';
 }
-function ppEdit(){const b=curBox(),ta=$('#ppTA');$('#ppEL').innerHTML=b?`✍️ Đang gõ vào: <b>${esc(boxName())}</b> — Unikey: <b>${PP.uni?'V (tiếng Việt)':'E (tiếng Anh)'}</b>`:'✍️ Gõ chữ — chưa chọn ô nào';ta.disabled=!b;ta.value=b?b.txt:'';}
+function ppEdit(){const b=curBox(),ta=$('#ppTA');$('#ppEL').textContent=b?boxName():'';ta.disabled=!b;ta.value=b?b.txt:'';}
 function ppSteps(){
   const st=PP.def.steps;PP.fin=st.every((s,k)=>ppDone(k));PP.firstUndone=st.findIndex((s,k)=>!ppDone(k));
+  if(TESTMODE){$('#ppSteps').innerHTML='';return;}
   $('#ppSteps').innerHTML=st.map((s,k)=>{const d=ppDone(k);return `<span class="sc ${d?'done':k===PP.firstUndone?'now':''}">${d?'✔ ':''}${esc(s[1])}</span>`}).join('');
 }
 function ppHint(){
   const h=$('#simHint');if(!h)return;ppSteps();
+  if(TESTMODE){h.innerHTML=testBar();return;}
   if(PP.fin){h.innerHTML=`<div class="sim-hero">${heroSVG(S.hero,S.eq,'happy')}</div><div class="sim-say"><div class="sim-stepno">Hoàn thành!</div><div>🎉 Giỏi quá! Em đã làm đủ các yêu cầu giống hệt trên máy tính thật.</div><button class="btn green" data-p="done">✔ Xong, quay lại bài</button></div>`;if(!PP.fx){PP.fx=1;SFX.ok();confetti(40,innerWidth/2,innerHeight*.4);}return;}
   PP.fx=0;const id=PP.def.steps[PP.firstUndone][0];
   h.innerHTML=`<div class="sim-hero">${heroSVG(S.hero,S.eq,PP.bad?'sad':'')}</div><div class="sim-say ${PP.bad?'bad':''}"><div class="sim-stepno">Còn ${PP.def.steps.filter((s,k)=>!ppDone(k)).length} yêu cầu</div><div>${esc(PP.msg||PHINT[id])}</div></div>`;
@@ -1015,33 +1145,42 @@ function ppHint(){
 function ppDlg(){
   const w=$('#ppDlgW');if(!PP.dlg){w.innerHTML='';return;}
   if(PP.dlg==='pics'){w.innerHTML=`<div class="dlgbg"><div class="dlg"><div class="wbar"><span>🖼️ Insert Picture <small>(Chèn hình ảnh)</small></span><div class="wbtns"><button class="x" data-p="dlgx">✕</button></div></div><div class="dlgb"><p><b>Chọn một hình để chèn vào Trang ${PP.cur+1}:</b></p><div class="pgrid">${PP.def.pics.length?PP.def.pics.map((p,k)=>`<div class="pcard" data-p="pickpic" data-v="${k}"><span>${p[0]}</span><small>${p[1]}</small></div>`).join(''):'<small>Bài này không cần chèn hình.</small>'}</div></div></div></div>`;return;}
-  w.innerHTML=`<div class="dlgbg"><div class="dlg"><div class="wbar"><span>💾 Save As <small>(Lưu thành)</small></span><div class="wbtns"><button class="x" data-p="dlgx">✕</button></div></div><div class="dlgb">
-   <p><b>1. Chọn nơi lưu (Save in):</b></p><div class="dirs">${PP.def.dirs.map(d=>`<button class="${PP.dir===d[0]?'on':''}" data-p="dir" data-v="${d[0]}">${d[1]}</button>`).join('')}</div>
-   <p><b>2. File name <small>(Tên tệp)</small>:</b></p><input id="ppFn" value="${esc(PP.fnv!==undefined?PP.fnv:'Document1')}" maxlength="30" autocomplete="off"><div class="dlgerr" id="ppErr">${esc(PP.err)}</div>
-   <div class="row" style="margin-top:8px"><button class="btn green" data-p="dlgsave">💾 Save</button><button class="btn ghost" data-p="dlgx">Cancel</button></div></div></div></div>`;
+  const cp=(PP.def.dirs.find(d=>d[0]===PP.dir)||[])[3]||'This PC';
+  w.innerHTML=`<div class="dlgbg"><div class="dlg sa"><div class="wbar"><span>${PP.word?'W':'P'} Save As <small>(Lưu thành)</small></span><div class="wbtns"><button class="x" data-p="dlgx">✕</button></div></div><div class="dlgb">
+   <div class="sa-addr">← → ↑ <span>${esc(cp)}</span></div>
+   <div class="sa-tree" role="listbox">${PP.def.dirs.map(d=>`<div class="tr ${PP.dir===d[0]?'on':''}" style="padding-left:${10+d[2]*20}px" data-p="dir" data-v="${d[0]}">${d[0]==='C'||d[0]==='D'?'💽':'📁'} ${esc(d[1])}</div>`).join('')}</div>
+   <div class="sa-row"><label for="ppFn">File name:</label><input id="ppFn" value="${esc(PP.fnv!==undefined?PP.fnv:PP.name)}" maxlength="30" autocomplete="off"></div>
+   <div class="sa-row"><label>Save as type:</label><span class="sa-type">${PP.word?'Word Document (*.docx)':'PowerPoint Presentation (*.pptx)'}</span></div>
+   <div class="dlgerr" id="ppErr">${esc(PP.err)}</div>
+   <div class="row" style="margin-top:8px;justify-content:flex-end"><button class="btn green" data-p="dlgsave">💾 Save</button><button class="btn ghost" data-p="dlgx">Cancel</button></div></div></div></div>`;
 }
+const ppNormName=v=>v.trim().replace(/\.(pptx|docx)$/i,'').replace(/\s+/g,'').toLowerCase();
 const PA={
-  exit(){closePpt(false)},done(){closePpt(true)},
+  noop(){},exit(){closePpt(false)},done(){closePpt(true)},
   tab(ds){PP.tab=ds.dataset.v;ppTabs();ppRibbon();},
   fal(ds){ppFmt('al',ds.dataset.v)},fb(){ppFmt('b')},fi(){ppFmt('i')},fu(){ppFmt('u')},fbul(){ppFmt('bul')},
   uni(){PP.uni=!PP.uni;if(PP.uni)PP.uniUsed=true;SFX.click();ppSay(PP.uni?'Unikey đang ở chế độ V – gõ được tiếng Việt!':'Unikey đang ở chế độ E (tiếng Anh).');ppRender();},
-  thumb(ds){PP.cur=+ds.dataset.v;PP.sel=null;PP.msg='';SFX.click();ppRender();},
-  box(ds){PP.sel=ds.dataset.v;PP.msg='';SFX.click();ppRibbon();ppRenderSlide();ppEdit();ppHint();if(innerWidth>700)$('#ppTA').focus();},
-  newslide(){if(PP.slides.length>=8){ppSay('Đủ trang rồi em nhé!');return;}PP.slides.push(mkSlide('',''));PP.cur=PP.slides.length-1;PP.sel=null;PP.dirty=true;SFX.coin();ppRender();},
-  pics(){PP.tab='insert';PP.dlg='pics';ppDlg();},
-  pickpic(ds){const p=PP.def.pics[+ds.dataset.v];PP.slides[PP.cur].pic=p[0];PP.dirty=true;PP.dlg=null;PP.sel=null;SFX.coin();ppSay('Đã chèn hình! Giờ em nháy vào ô chữ dưới ảnh và gõ chú thích nhé.');ppRender();},
+  thumb(ds){PP.cur=+ds.dataset.v;PP.sel=null;PP.hl=null;PP.msg='';SFX.click();ppRender();},
+  box(ds){PP.sel=ds.dataset.v;PP.hl=null;PP.msg='';SFX.click();ppRibbon();ppRenderSlide();ppEdit();ppHint();const ta=$('#ppTA');if(ta&&!ta.disabled)ta.focus();},
+  newslide(){if(PP.slides.length>=8){ppSay('Đủ trang rồi em nhé!');return;}PP.slides.push(mkSlide('',''));PP.cur=PP.slides.length-1;PP.sel=null;PP.dirty=true;PP.saved=false;SFX.coin();ppRender();},
+  pics(){if(PP.word)return;PP.tab='insert';PP.dlg='pics';ppDlg();},
+  pickpic(ds){const p=PP.def.pics[+ds.dataset.v];PP.slides[PP.cur].pic=p[0];PP.dirty=true;PP.saved=false;PP.dlg=null;PP.sel=null;SFX.coin();ppSay('Đã chèn hình! Giờ em nháy vào ô chữ dưới ảnh và gõ chú thích nhé.');ppRender();},
   save(){
     if(PP.def.open||PP.named){PP.saved=true;PP.dirty=false;SFX.ok();ppSay('💾 Đã lưu tệp "'+PP.name+'".');ppRender();}
     else PA.saveas();
   },
   saveas(){PP.dlg='save';PP.err='';ppDlg();},
   dlgx(){PP.dlg=null;ppDlg();},
-  dir(ds){const f=$('#ppFn');PP.fnv=f?f.value:undefined;PP.dir=ds.dataset.v;ppDlg();},
+  dir(ds){const f=$('#ppFn');PP.fnv=f?f.value:undefined;PP.dir=ds.dataset.v;PP.err='';ppDlg();},
   dlgsave(){
-    const v=($('#ppFn').value||'').trim().replace(/\.pptx$/i,'');PP.fnv=v;
-    if(PP.dir!==PP.def.okdir){PP.err=PP.def.dirErr;SFX.bad();ppDlg();return;}
-    if(!PP.def.files.some(x=>x.toLowerCase()===v.replace(/\s+/g,'').toLowerCase())){PP.err='Tên tệp chưa đúng. Đề yêu cầu đặt tên là "QueHuong" (hoặc "TruongEm") nhé!';SFX.bad();ppDlg();return;}
-    PP.name=v;PP.named=true;PP.saved=true;PP.dirty=false;PP.dlg=null;SFX.ok();ppSay('💾 Đã lưu "'+PP.name+'.docx" vào thư mục đã chọn!');ppRender();
+    const raw=($('#ppFn').value||'').trim();PP.fnv=raw;
+    const dirOk=PP.dir===PP.def.okdir,nameOk=PP.def.files.some(x=>x.toLowerCase()===ppNormName(raw));
+    if(!PP.dir){PP.err='Em hãy chọn nơi lưu tệp ở danh sách phía trên.';SFX.bad();ppDlg();return;}
+    if(!TESTMODE){
+      if(!dirOk){PP.err=PP.def.dirErr;SFX.bad();ppDlg();return;}
+      if(!nameOk){PP.err='Tên tệp chưa đúng. Đề yêu cầu đặt tên là '+PP.def.files.map(x=>'"'+x+'"').join(' hoặc ')+' nhé!';SFX.bad();ppDlg();return;}
+    }
+    PP.okSave=dirOk&&nameOk;PP.name=raw.replace(/\.(pptx|docx)$/i,'')||PP.name;PP.named=true;PP.saved=true;PP.dirty=false;PP.dlg=null;SFX.ok();ppSay('💾 Đã lưu "'+PP.name+(PP.word?'.docx':'.pptx')+'" vào thư mục đã chọn!');ppRender();
   }
 };
 
@@ -1060,68 +1199,94 @@ const FXSTEPS=[
 ];
 const FXHINT={
  d:'Nháy đúp chuột vào ổ đĩa Data (D:) để mở. (Điện thoại: chạm 2 lần thật nhanh.)',
- mk1:'Trong ổ D:, nháy chuột PHẢI vào vùng trống → New → Folder, gõ tên HOC TAP LOP 5 rồi nhấn Enter. (Điện thoại: chạm nút chuột "Trái/Phải" để chọn PHẢI rồi chạm vùng trống.)',
+ mk1:'Trong ổ D:, nháy chuột PHẢI vào vùng trống → New → Folder (hoặc nút New folder trên thanh Home), gõ tên HOC TAP LOP 5 rồi nhấn Enter.',
  o1:'Nháy đúp chuột vào thư mục HOC TAP LOP 5 để mở nó ra.',
- mk2:'Bên trong HOC TAP LOP 5, nháy chuột phải → New → Folder và đặt tên VAN BAN.',
- mk3:'Tạo thêm một thư mục con nữa: nháy chuột phải → New → Folder và đặt tên HINH ANH.'
+ mk2:'Bên trong HOC TAP LOP 5, tạo thư mục mới và đặt tên VAN BAN.',
+ mk3:'Tạo thêm một thư mục con nữa và đặt tên HINH ANH.'
 };
+const icFolder='<svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true"><path d="M2 8a3 3 0 0 1 3-3h13l4 5h21a3 3 0 0 1 3 3v22a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#f5c34a"/><path d="M2 15h44v20a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#ffd96a"/></svg>';
+const icDrive='<svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true"><rect x="3" y="10" width="42" height="22" rx="4" fill="#c9ced8" stroke="#8a93a6" stroke-width="2"/><rect x="8" y="24" width="26" height="4" rx="1" fill="#e9ecf2"/><circle cx="39" cy="26" r="2" fill="#3ec46d"/></svg>';
+const icFolderS='<svg viewBox="0 0 48 40" width="18" height="15" aria-hidden="true"><path d="M2 8a3 3 0 0 1 3-3h13l4 5h21a3 3 0 0 1 3 3v22a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#f5c34a"/></svg>';
 function fxPathNames(){return ['This PC'].concat(FX.path.map(n=>n.n));}
 function openFx(){
-  FX={root:{n:'This PC',c:[{n:'Local Disk (C:)',key:'C',c:[{n:'Windows',c:[]},{n:'Program Files',c:[]}]},{n:'Data (D:)',key:'D',c:[]}]},path:[],mode:'L',ctx:null,sub:false,edit:null,msg:'',bad:false,vis:{},last:null,fin:false};
+  FX={root:{n:'This PC',c:[{n:'Local Disk (C:)',key:'C',c:[{n:'Windows',c:[]},{n:'Program Files',c:[]}]},{n:'Data (D:)',key:'D',c:[]}]},path:[],mode:'L',ctx:null,sub:false,edit:null,msg:'',bad:false,vis:{},last:null,fin:false,tab:'home',sel:null};
   const o=document.createElement('div');o.id='sim';o.className='sim fx';
   o.innerHTML=`<div class="sim-top"><b>🖥️ File Explorer ảo – Bài 3</b><div class="sim-steps" id="fxSteps"></div><button class="btn ghost" data-f="exit" style="padding:4px 12px;font-size:15px">✖ Thoát</button></div>
-  <div class="pp-app"><div class="pp-title" style="background:#e9a100"><span class="pp-logo" style="color:#e9a100">📁</span><span>File Explorer</span></div>
-   <div class="fx-bar"><button data-f="back" aria-label="Back">◀</button><button data-f="up" aria-label="Up">▲</button><div class="fx-addr" id="fxAddr"></div><div class="fx-search">🔍 Search</div></div>
-   <div class="fx-tools"><button data-f="newbtn">➕ New <small>(Mới)</small></button><div class="fx-mouse"><span>Chuột ảo:</span><button class="mb L on" data-f="mL">Trái</button><button class="mb R" data-f="mR">Phải</button></div></div>
+  <div class="pp-app fxapp"><div class="pp-title fxt"><span class="pp-logo">${icFolderS}</span><span class="pp-qs"><button data-f="noop" title="Properties">🔧</button><button data-f="newbtn2" title="New folder">📁</button></span><span class="pp-tt" id="fxTitle">Data (D:)</span><span class="pp-wc"><i>–</i><i>▢</i><i class="x">✕</i></span></div>
+   <div class="pp-tabs" id="fxTabs"></div><div class="pp-rib" id="fxRib"></div>
+   <div class="fx-bar"><button data-f="back" aria-label="Back">←</button><button data-f="noop" aria-label="Forward" class="dis">→</button><button data-f="up" aria-label="Up">↑</button><div class="fx-addr" id="fxAddr"></div><div class="fx-search" id="fxSearch">🔍 Search</div></div>
    <div class="fx-main"><div class="fx-nav" id="fxNav"></div><div class="fx-list" id="fxList" data-f="list"></div><div class="ctx" id="fxCtx" data-f="ctx"></div></div>
-   <div class="fx-status" id="fxStat"></div></div>
+   <div class="fx-status"><span id="fxStat"></span><span class="vw">▦ ☰</span></div></div>
+  <div class="sim-task"><div class="tray" style="margin-right:auto"><span>📁 File Explorer</span></div><div class="fx-mouse"><span>Chuột ảo:</span><button class="mb L on" data-f="mL">Trái</button><button class="mb R" data-f="mR">Phải</button></div></div>
   <div class="sim-hint" id="simHint"></div>`;
   document.body.appendChild(o);document.body.style.overflow='hidden';
   o.addEventListener('click',e=>fxClick(e,FX.mode));
   o.addEventListener('contextmenu',e=>{if(e.target.closest('#fxEd'))return;e.preventDefault();fxClick(e,'R');});
   o.addEventListener('keydown',e=>{if(e.target.id!=='fxEd')return;if(e.key==='Enter'){e.preventDefault();fxCommit(e.target.value);}else if(e.key==='Escape')fxCommit(null);});
   o.addEventListener('focusout',e=>{if(e.target.id==='fxEd'&&FX&&FX.edit)fxCommit(e.target.value);});
-  FX.key=e=>{if(e.key==='Escape'&&FX&&FX.ctx){FX.ctx=null;fxRender();}};document.addEventListener('keydown',FX.key);
+  FX.key=e=>{if(!FX||(e.target&&e.target.id==='fxEd'))return;
+    if(e.key==='Escape'&&FX.ctx){FX.ctx=null;fxRender();}
+    else if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==='n'){e.preventDefault();FA.newfolder();}
+    else if(e.key==='F2'&&FX.sel){e.preventDefault();FX.edit=FX.sel;fxRender();}
+    else if(e.key==='Delete'&&FX.sel){e.preventDefault();FA.delsel();}};
+  document.addEventListener('keydown',FX.key);
   fxRender();
 }
 function closeFx(done){
   if(!FX)return;document.removeEventListener('keydown',FX.key);const o=$('#sim');if(o)o.remove();document.body.style.overflow='';FX=null;
   if(done&&cur&&cur.boss){const idx=2,first=!cur.simDone[idx];cur.simDone[idx]=true;if(first){S.coins+=15;cur.gained+=15;save();updateCoins();floatText('+15 🪙',$('#heroW')||document.body);}renderEx();reveal();}
 }
-function fxSay(t,bad){if(!FX)return;FX.msg=t||'';FX.bad=!!bad;if(bad)SFX.bad();fxHint();}
+function fxSay(t,bad){if(!FX||TESTMODE)return;FX.msg=t||'';FX.bad=!!bad;if(bad)SFX.bad();fxHint();}
 function fxCommit(v){
   const n=FX.edit;if(!n)return;FX.edit=null;
   if(v!==null){let t=v.replace(/[\\\/:*?"<>|]/g,'').trim();if(t){const sib=fxCur().c.filter(x=>x!==n);let nm=t,k=2;while(sib.some(x=>fxNorm(x.n)===fxNorm(nm)))nm=t+' ('+k++ +')';n.n=nm;}}
   SFX.coin();FX.msg='';fxRender();
 }
-function fxNav(node){ // đường dẫn tới node con của root hoặc sâu hơn
+function fxNav(node){
   const find=(base,arr)=>{for(const c of base.c){if(c===node)return arr.concat(c);const r=find(c,arr.concat(c));if(r)return r;}return null;};
   FX.path=find(FX.root,[])||[];fxVisit();
 }
-function fxVisit(){const c=FX.path;if(c.length&&c[0].key==='D')FX.vis.D=true;const h=fxH();if(h&&c[c.length-1]===h)FX.vis.H=true;FX.ctx=null;FX.sub=false;FX.edit=null;FX.msg='';fxRender();}
+function fxVisit(){const c=FX.path;if(c.length&&c[0].key==='D')FX.vis.D=true;const h=fxH();if(h&&c[c.length-1]===h)FX.vis.H=true;FX.ctx=null;FX.sub=false;FX.edit=null;FX.sel=null;FX.msg='';fxRender();}
+function fxRibbon(){
+  const grp=(cap,inner)=>`<div class="rg"><div class="rbody">${inner}</div><div class="cap">${cap}</div></div>`;
+  const d=(t,ic)=>`<button class="dis" data-f="noop">${ic} ${t}</button>`;
+  if(FX.tab==='home')return grp('Clipboard',`<button class="big dis" data-f="noop"><span>${icPaste}</span>Paste</button><div class="col">${d('Cut','✂')}${d('Copy','⧉')}</div>`)
+   +grp('Organize',`<div class="col">${d('Move to','➜')}${d('Copy to','⧉')}</div><div class="col"><button data-f="delsel">🗑 Delete</button><button data-f="renamesel">✏ Rename</button></div>`)
+   +grp('New',`<button class="big" data-f="newfolder" title="New folder (Ctrl+Shift+N)"><span>${icFolder.replace('width="48" height="40"','width="34" height="28"')}</span>New folder</button><button class="big dis" data-f="noop"><span style="font-size:22px">📄</span>New item ▾</button>`)
+   +grp('Open',`<div class="col">${d('Properties','ⓘ')}${d('Open','📂')}</div>`)+grp('Select',`<div class="col">${d('Select all','☑')}${d('Select none','☐')}</div>`);
+  if(FX.tab==='file')return `<div class="rg" style="flex:1"><div class="rbody" style="color:#9a93b8;font-weight:700;align-items:center">Open new window • Open Windows PowerShell • Options • Help • Close</div><div class="cap">File</div></div>`;
+  return `<div class="rg" style="flex:1"><div class="rbody" style="color:#9a93b8;font-weight:700;align-items:center">Nhóm lệnh này không cần dùng trong bài thực hành.</div><div class="cap">&nbsp;</div></div>`;
+}
 function fxRender(){
   fxSteps();
-  $('#fxAddr').innerHTML=fxPathNames().map((n,k)=>`<span class="crumb" data-f="crumb" data-v="${k}">${esc(n)}</span>`).join(' ❯ ');
-  $('#fxNav').innerHTML=`<div class="nv" data-f="navpc">💻 This PC</div><div class="nv" data-f="navdoc">📄 Documents</div><div class="nv" data-f="navdoc">🖥️ Desktop</div><div class="nv ${FX.path[0]&&FX.path[0].key==='C'?'on':''}" data-f="navC">💽 Local Disk (C:)</div><div class="nv ${FX.path[0]&&FX.path[0].key==='D'?'on':''}" data-f="navD">💽 Data (D:)</div>`;
+  $('#fxTabs').innerHTML=[['file','File'],['home','Home'],['share','Share'],['view','View']].map(t=>`<button class="${FX.tab===t[0]?'on':''} ${t[0]==='file'?'ft':''}" data-f="tab" data-v="${t[0]}">${t[1]}</button>`).join('');
+  $('#fxRib').innerHTML=fxRibbon();
+  const names=fxPathNames();
+  $('#fxAddr').innerHTML=names.map((n,k)=>`<span class="crumb" data-f="crumb" data-v="${k}">${esc(n)}</span>`).join('<i class="chev">›</i>');
+  $('#fxSearch').textContent='🔍 Search '+(names[names.length-1]);$('#fxTitle').textContent=names[names.length-1];
+  const nv=(a,ic,t,on,pad)=>`<div class="nv ${on?'on':''}" style="padding-left:${8+(pad||0)*14}px" data-f="${a}">${ic} ${t}</div>`;
+  const p0=FX.path[0]&&FX.path[0].key;
+  $('#fxNav').innerHTML=`<div class="nvh">⭐ Quick access</div>${nv('navdoc','🖥️','Desktop',0,1)}${nv('navdoc','⬇️','Downloads',0,1)}${nv('navdoc','📄','Documents',0,1)}${nv('navdoc','🖼️','Pictures',0,1)}<div class="nvh">💻 <span data-f="navpc" style="cursor:pointer">This PC</span></div>${nv('navC','💽','Local Disk (C:)',p0==='C',1)}${nv('navD','💽','Data (D:)',p0==='D',1)}`;
   const cu=fxCur();
-  $('#fxList').innerHTML=cu.c.length?cu.c.map((n,k)=>`<div class="fxi ${FX.sel===n?'sel':''}" data-f="item" data-v="${k}"><span class="ic">${n.key?'💽':'📁'}</span>${FX.edit===n?`<input id="fxEd" value="${esc(n.n)}" maxlength="40" autocomplete="off">`:`<span class="nm">${esc(n.n)}</span>`}</div>`).join(''):'<div class="fxempty">This folder is empty. <small>(Thư mục trống)</small></div>';
-  $('#fxStat').textContent=cu.c.length+' item(s)';
+  $('#fxList').innerHTML=cu.c.length?cu.c.map((n,k)=>`<div class="fxi ${FX.sel===n?'sel':''}" data-f="item" data-v="${k}"><span class="ic">${n.key?icDrive:icFolder}</span>${FX.edit===n?`<input id="fxEd" value="${esc(n.n)}" maxlength="40" autocomplete="off">`:`<span class="nm">${esc(n.n)}</span>`}</div>`).join(''):'<div class="fxempty">This folder is empty.</div>';
+  $('#fxStat').textContent=cu.c.length+(cu.c.length===1?' item':' items')+(FX.sel?'   1 item selected':'');
   const c=$('#fxCtx');c.classList.toggle('on',!!FX.ctx);
   if(FX.ctx){
     const it=FX.ctx.node;
-    c.innerHTML=it?'<div data-f="cOpen">Open <small>(Mở)</small></div><div data-f="cRename">Rename <small>(Đổi tên)</small></div><div data-f="cDel">Delete <small>(Xóa)</small></div>'
-     :`<div data-f="cView">View <small>(Xem)</small></div><div data-f="cSort">Sort by <small>(Sắp xếp)</small></div><hr><div data-f="cNew">New ▸ <small>(Tạo mới)</small></div>${FX.sub?'<div class="sub" data-f="cFolder">📁 Folder <small>(Thư mục)</small></div><div class="sub" data-f="cText">📄 Text Document</div>':''}`;
-    c.style.left=Math.max(4,Math.min(FX.ctx.x,($('.fx-main').clientWidth||300)-190))+'px';c.style.top=Math.max(4,Math.min(FX.ctx.y,($('.fx-main').clientHeight||200)-170))+'px';
+    c.innerHTML=it?'<div data-f="cOpen"><b>Open</b></div><div class="dsb">Open in new window</div><div class="dsb">Pin to Quick access</div><hr><div class="dsb">Cut</div><div class="dsb">Copy</div><hr><div data-f="cDel">Delete</div><div data-f="cRename">Rename</div><hr><div class="dsb">Properties</div>'
+     :`<div class="dsb">View ▸</div><div class="dsb">Sort by ▸</div><div class="dsb">Group by ▸</div><div class="dsb">Refresh</div><hr><div class="dsb">Paste</div><hr><div data-f="cNew">New ▸</div>${FX.sub?'<div class="sub" data-f="cFolder">📁 Folder</div><div class="sub" data-f="cShort">🔗 Shortcut</div><div class="sub" data-f="cText">📄 Text Document</div><div class="sub" data-f="cText">📝 Microsoft Word Document</div>':''}<hr><div class="dsb">Properties</div>`;
+    c.style.left=Math.max(4,Math.min(FX.ctx.x,($('.fx-main').clientWidth||300)-200))+'px';c.style.top=Math.max(4,Math.min(FX.ctx.y,($('.fx-main').clientHeight||200)-260))+'px';
   }
   if(FX.edit){const i=$('#fxEd');if(i){i.focus();i.select();}}
   fxHint();
 }
-function fxSteps(){FX.fin=FXSTEPS.every(s=>s[2]());FX.first=FXSTEPS.findIndex(s=>!s[2]());$('#fxSteps').innerHTML=FXSTEPS.map((s,k)=>{const d=s[2]();return `<span class="sc ${d?'done':k===FX.first?'now':''}">${d?'✔ ':''}${esc(s[1])}</span>`}).join('');}
+function fxSteps(){FX.fin=FXSTEPS.every(s=>s[2]());FX.first=FXSTEPS.findIndex(s=>!s[2]());const e=$('#fxSteps');if(TESTMODE){e.innerHTML='';return;}e.innerHTML=FXSTEPS.map((s,k)=>{const d=s[2]();return `<span class="sc ${d?'done':k===FX.first?'now':''}">${d?'✔ ':''}${esc(s[1])}</span>`}).join('');}
 function fxHint(){
   const h=$('#simHint');if(!h)return;fxSteps();
+  if(TESTMODE){h.innerHTML=testBar();return;}
   if(FX.fin){h.innerHTML=`<div class="sim-hero">${heroSVG(S.hero,S.eq,'happy')}</div><div class="sim-say"><div class="sim-stepno">Hoàn thành!</div><div>🎉 Giỏi quá! Cây thư mục HOC TAP LOP 5 đã có VAN BAN và HINH ANH.</div><button class="btn green" data-f="done">✔ Xong, quay lại bài</button></div>`;if(!FX.fx){FX.fx=1;SFX.ok();confetti(40,innerWidth/2,innerHeight*.4);}return;}
   FX.fx=0;const id=FXSTEPS[FX.first][0];let m=FX.msg;
-  if(!m&&fxCur().c.some(x=>fxNorm(x.n).startsWith('new folder')))m='Thư mục đang tên "New folder". Em đổi lại đúng tên: nháy chuột phải vào thư mục → Rename, gõ tên rồi nhấn Enter.';
+  if(!m&&fxCur().c.some(x=>fxNorm(x.n).startsWith('new folder')))m='Thư mục đang tên "New folder". Em đổi lại đúng tên: chọn thư mục rồi nhấn F2 (hoặc nháy phải → Rename), gõ tên rồi nhấn Enter.';
   h.innerHTML=`<div class="sim-hero">${heroSVG(S.hero,S.eq,FX.bad?'sad':'')}</div><div class="sim-say ${FX.bad?'bad':''}"><div class="sim-stepno">Bước ${FX.first+1}/${FXSTEPS.length}</div><div>${esc(m||FXHINT[id])}</div></div>`;
 }
 function fxClick(e,btn){
@@ -1132,23 +1297,27 @@ function fxOpenCtx(e,node){
   const r=$('.fx-main').getBoundingClientRect();FX.ctx={x:e.clientX-r.left,y:e.clientY-r.top,node};FX.sub=false;fxRender();
 }
 const FA={
-  exit(){closeFx(false)},done(){closeFx(true)},
+  noop(){},exit(){closeFx(false)},done(){closeFx(true)},
+  tab(ds){FX.tab=ds.dataset.v;fxRender();},
   mL(){FX.mode='L';$$('.fx-mouse .mb').forEach(b=>b.classList.toggle('on',b.classList.contains('L')));},
   mR(){FX.mode='R';$$('.fx-mouse .mb').forEach(b=>b.classList.toggle('on',b.classList.contains('R')));fxSay('Chuột ảo đang ở chế độ PHẢI. Chạm vào vùng trống (hoặc vào thư mục) để mở bảng chọn!');},
   back(){if(FX.path.length){FX.path.pop();fxVisit();}},up(){if(FX.path.length){FX.path.pop();fxVisit();}},
   crumb(ds){FX.path=FX.path.slice(0,+ds.dataset.v);fxVisit();},
   navpc(){FX.path=[];fxVisit();},navC(){fxNav(FX.root.c[0]);},navD(){fxNav(FX.root.c[1]);},navdoc(){fxSay('Bài này làm trên ổ đĩa (D:) nhé. Em chọn Data (D:) ở cột bên trái!',1);},
-  newbtn(ds,e){const r=ds.getBoundingClientRect(),m=$('.fx-main').getBoundingClientRect();FX.ctx={x:r.left-m.left,y:4,node:null};FX.sub=true;fxRender();},
-  cView(){FX.ctx=null;fxRender();},cSort(){FX.ctx=null;fxRender();},cText(){FX.ctx=null;fxSay('Bài này em tạo Folder (thư mục) nhé, không phải Text Document!',1);fxRender();},
-  cNew(){FX.sub=!FX.sub;fxRender();},
-  cFolder(){
-    if(!FX.path.length){FX.ctx=null;fxRender();fxSay('Ở đây là This PC, chưa tạo thư mục được. Em mở ổ đĩa (D:) trước nhé!',1);return;}
+  newfolder(){
+    if(!FX.path.length){FX.ctx=null;fxRender();fxSay('Ở This PC chưa tạo thư mục được. Em mở ổ đĩa (D:) trước nhé!',1);return;}
     const n={n:'New folder',c:[]};fxCur().c.push(n);FX.edit=n;FX.ctx=null;FX.sel=n;SFX.click();fxRender();
   },
+  newbtn2(){FA.newfolder();},
+  renamesel(){if(FX.sel&&!FX.sel.key){FX.edit=FX.sel;fxRender();}else fxSay('Em chọn một thư mục trước rồi mới đổi tên nhé!',1);},
+  delsel(){const n=FX.sel;if(!n||n.key){fxSay('Em chọn một thư mục cần xóa trước nhé!',1);return;}const c=fxCur().c;c.splice(c.indexOf(n),1);FX.sel=null;fxSay('Đã xóa thư mục. Em tạo lại đúng tên theo đề nhé.');fxRender();},
+  cView(){FX.ctx=null;fxRender();},cSort(){FX.ctx=null;fxRender();},cText(){FX.ctx=null;fxRender();fxSay('Bài này em tạo Folder (thư mục) nhé!',1);},cShort(){FX.ctx=null;fxRender();fxSay('Bài này em tạo Folder (thư mục) nhé!',1);},
+  cNew(){FX.sub=!FX.sub;fxRender();},
+  cFolder(){FA.newfolder();},
   cOpen(){const n=FX.ctx.node;FX.ctx=null;FA.open(n);},
   cRename(){FX.edit=FX.ctx.node;FX.ctx=null;fxRender();},
-  cDel(){const n=FX.ctx.node,c=fxCur().c;c.splice(c.indexOf(n),1);FX.ctx=null;fxSay('Đã xóa thư mục. Em tạo lại đúng tên theo đề nhé.');fxRender();},
-  open(n){if(n.c&&!n.key||n.key){FX.path.push(n);fxVisit();}},
+  cDel(){FX.sel=FX.ctx.node;FX.ctx=null;FA.delsel();},
+  open(n){FX.path.push(n);fxVisit();},
   list(ds,e,btn){FX.sel=null;if(btn==='R'){if(!FX.path.length){FX.ctx=null;fxRender();fxSay('Ở This PC không tạo thư mục được. Em mở ổ đĩa (D:) trước nhé!',1);return;}FX.mode='L';$$('.fx-mouse .mb').forEach(b=>b.classList.toggle('on',b.classList.contains('L')));fxOpenCtx(e,null);return;}FX.ctx=null;fxRender();},
   ctx(){},
   item(ds,e,btn){
@@ -1226,6 +1395,7 @@ const ACT={
   buy(t){const it=ITEMS[tab].find(x=>x.id===t.dataset.v);if(S.coins<it.p){SFX.bad();toast(`Em cần thêm ${it.p-S.coins} 🪙 nữa. Chơi tiếp để kiếm vàng nhé!`);return;}
     S.coins-=it.p;S.owned[tab].push(it.id);S.eq[tab]=it.id;save();SFX.buy();confetti(22,innerWidth/2,innerHeight/2);wardrobe();},
   settings(){settings();},
+  testOpen(t){TEST.cur=+t.dataset.v;ACT.openSim({dataset:{v:t.dataset.v}});},
   openSim(t){+t.dataset.v===2?openFx():openPpt(+t.dataset.v);},
   togSound(){S.sound=!S.sound;save();settings();if(S.sound)SFX.click();},
   togMusic(){S.music=!S.music;save();if(S.music)musicStart(curSong);else musicStop();syncMusicBtn();if($('#modal').classList.contains('on')&&$('.sw[data-a=togUnlock]'))settings();},
@@ -1246,7 +1416,7 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ================= KHỞI ĐỘNG ================= */
-load();renderTitle();
+load();if(TESTMODE){renderTest();show('s-test');}else{renderTitle();document.body.dataset.scr='s-title';}
 </script>
 </body>
 </html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm tra thực hành Tin học</title>
+<style>
+:root{--ink:#3a2a66;--ink2:#6b5a99}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#bfe9ff,#e4ddff 60%,#ffe3f1)}
+header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:4px solid var(--ink)}
+header h1{margin:0;font-size:clamp(16px,3.5vw,22px);flex:1;min-width:180px}
+.b{font:900 15px inherit;font-family:inherit;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:5px 16px;cursor:pointer;text-decoration:none;box-shadow:0 3px 0 var(--ink)}
+.b:hover{background:#ffe9a8}.b.on{background:#3ddc84}.b[data-g="4"].on{background:#ffd23f}.b[data-g="5"].on{background:#ff7aa8}
+.home{font-size:13px}
+#fr{flex:1;width:100%;border:0;background:transparent;min-height:0}
+.empty[hidden],#fr[hidden]{display:none}
+.empty{flex:1;display:grid;place-items:center;text-align:center;padding:20px}
+.empty div{max-width:520px;font-weight:700;color:var(--ink2);font-size:18px}.empty big{display:block;font-size:56px;margin-bottom:8px}
+</style></head><body>
+<header><a class="b home" href="index.html">🏠 Trang chủ</a><h1>📝 Kiểm tra thực hành Tin học</h1>
+<button class="b" data-g="3">Lớp 3</button><button class="b" data-g="4">Lớp 4</button><button class="b" data-g="5">Lớp 5</button></header>
+<div class="empty" id="em"><div><big>🖥️</big>Chọn lớp ở phía trên để làm bài kiểm tra thực hành trên máy tính ảo.<br><small>Bài kiểm tra chỉ có phần thực hành, không có hướng dẫn kèm theo.</small></div></div>
+<iframe id="fr" title="Bài kiểm tra" hidden></iframe>
+<script>
+const fr=document.getElementById('fr'),em=document.getElementById('em');
+function pick(g){document.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on',b.dataset.g===String(g)));em.hidden=true;fr.hidden=false;fr.src='Tin-hoc-'+g+'.html?kiemtra=1';try{history.replaceState(null,'','#lop'+g)}catch(e){}}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick(b.dataset.g));
+const m=location.hash.match(/lop([345])/);if(m)pick(m[1]);
+</script></body></html>
