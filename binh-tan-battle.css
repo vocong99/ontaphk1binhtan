@@ -1,0 +1,217 @@
+/* Phòng máy Bình Tân, sân đấu phiêu lưu. Giao diện riêng, không đổi luật chơi. */
+html[data-bt-grade] #s-battle,
+html[data-bt-grade] #s-result {
+  --game-ink:#162d4c; --game-ivory:#fff7dd; --game-gold:#ffc63b; --game-teal:#4ee3bc;
+  --game-shadow:#101e38; --game-nav:#133958;
+}
+html[data-bt-grade] #s-battle {
+  background:
+    linear-gradient(180deg,#11334f8a 0%,#c9f8f443 47%,#badfe6 100%),
+    url("assets/thung-lung-binh-tan.webp") center center/cover fixed no-repeat,
+    #c8f4ef;
+  min-height:100svh;padding-bottom:34px;
+}
+html[data-bt-grade] #s-battle .hud {
+  background:radial-gradient(ellipse at 42% 0,#31789b 0%,transparent 70%),linear-gradient(#214c70,#122d50);
+  border-bottom:4px solid #0c2746;box-shadow:0 3px #6de8d9,0 6px #17305036;
+  min-height:60px;padding:7px max(11px,calc((100vw - 1240px)/2));
+}
+#s-battle .hud-title b{font-weight:950;letter-spacing:.01em}
+#s-battle .hud-title small{color:#dffaff}
+#s-battle .hud .iconbtn{background:linear-gradient(#fffef0,#ffe3a0);border-color:#16304e;box-shadow:0 2px #0b1b30;color:#173050}
+#s-battle .hud .chip{background:linear-gradient(#fff2a4,#ffcf48);box-shadow:inset 0 2px #fff7c8,0 2px #0b1b30;border-width:2px}
+#s-battle .hearts{align-items:center;border:1px solid #64a9bf;border-radius:12px;padding:2px 6px;background:#0d2848;line-height:1.15}
+#s-battle .main{padding:18px 13px 8px;max-width:1240px;gap:17px;margin:0 auto}
+html[data-bt-grade] #s-battle .stage {
+  isolation:isolate;border:4px solid var(--game-ink);border-radius:23px;box-shadow:0 7px var(--game-shadow),0 10px #12274740;
+  min-width:0;
+}
+#s-battle .stage::before{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  border:3px solid #ffffff65;border-radius:19px;
+  box-shadow:inset 0 -18px #082c3330,inset 0 11px #fff3;
+}
+#s-battle .stage::after{
+  content:"";position:absolute;bottom:0;left:0;right:0;z-index:3;pointer-events:none;height:24px;
+  background:
+    linear-gradient(180deg,var(--platform-top,#a9de47) 0 4px,transparent 4px),
+    linear-gradient(90deg,#fff3 0 18%,transparent 18% 51%,#17305032 51% 69%,transparent 69%) 0 6px/49px 6px repeat-x,
+    linear-gradient(90deg,transparent 0 20%,#17305033 20% 54%,transparent 54% 78%,#fff2 78%) 9px 16px/64px 8px repeat-x,
+    linear-gradient(var(--platform-middle,#479449) 55%,var(--platform-shadow,#315e41) 55%);
+  border-top:2px solid #fff7;
+}
+#s-battle .stage.th-sea{--platform-top:#85e2f1;--platform-middle:#28a7b4;--platform-shadow:#226887}
+#s-battle .stage.th-mountain{--platform-top:#ffe381;--platform-middle:#cb8348;--platform-shadow:#9b5740}
+#s-battle .stage.th-treasure{--platform-top:#ffcf68;--platform-middle:#c88853;--platform-shadow:#815343}
+#s-battle .stage.th-city{--platform-top:#bfe7ff;--platform-middle:#6c97b6;--platform-shadow:#426584}
+#s-battle .stage.th-castle{--platform-top:#e6b7fe;--platform-middle:#825bb7;--platform-shadow:#583e8c}
+#s-battle .stage .fw{bottom:19px}
+#s-battle .stage .pet{bottom:17px}
+#s-battle .stage .hpbar{
+  background:linear-gradient(#fffbe4,#ffdc91);border:2px solid var(--game-ink);border-radius:10px;box-shadow:0 3px var(--game-ink);
+}
+#s-battle .stage .hp{border-width:2px;background:#f1a4ab}
+#s-battle .stage .hp i{background:linear-gradient(#ffa2a9 0 25%,#f55d72 25% 74%,#c54052 74%)}
+#s-battle .stage .hp.seg i.off{background:#ffd9df}
+#s-battle .stage .combo.on{color:#ffe36b}
+html[data-bt-grade] #s-battle .qcard {
+  min-width:0;color:var(--game-ink);
+  background:linear-gradient(160deg,#fffef5,#fff1c7);border:3px solid var(--game-ink);
+  border-radius:22px;padding:15px 16px 17px;box-shadow:0 6px var(--game-shadow),inset 0 0 0 3px #f2cd7a;
+}
+#s-battle .qtop{
+  background:linear-gradient(#1b5b78,#163a56);border:2px solid #173050;border-radius:12px;
+  padding:6px;gap:9px;box-shadow:0 2px #183c5d6b;margin:0 0 10px;
+}
+#s-battle .qtop .qnum{border:1px solid #fff6b0;border-radius:8px;box-shadow:none;background:linear-gradient(#fff5a2,#ffcc3b);font-weight:950}
+#s-battle .qtop .qnum.boss{background:linear-gradient(#ffecd5,#ffc690)}
+#s-battle .qtop .qprog{color:#f2feff;line-height:1.18;font-size:clamp(12px,1.6vw,14px)}
+#s-battle .qtop .iconbtn{box-shadow:none;border:1px solid #8ddddd;border-radius:8px;background:#e5fff7;color:#173050}
+#s-battle .qtext{margin:9px 0 12px}
+#s-battle .opts{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+html[data-bt-grade] #s-battle .opt{
+  min-width:0;min-height:62px;border-radius:12px;padding:7px 9px;gap:8px;
+  border:2px solid #183654;background:linear-gradient(#fffef3,#f9e7af);box-shadow:0 3px #163452,inset 0 -2px #e4c786;
+  font-size:clamp(16px,1.8vw,20px);line-height:1.32;overflow-wrap:anywhere;align-items:flex-start;
+}
+#s-battle .opt .ltr{width:35px;height:35px;border-radius:10px;box-shadow:inset 0 -3px #16345232}
+#s-battle .opt .ltr + span{padding-block:4px;min-width:0}
+html[data-bt-grade] #s-battle .opt.correct{
+  background:linear-gradient(#e6ffe9,#9bf0c1);border-color:#1a6c51;box-shadow:0 3px #1a6c51,inset 0 -2px #51b783;
+}
+html[data-bt-grade] #s-battle .opt.wrong{
+  background:linear-gradient(#fff0e6,#ffbdb7);border-color:#943831;box-shadow:0 3px #943831,inset 0 -2px #dc8679;
+}
+html[data-bt-grade] #s-battle .opt:is(:hover,:focus-visible):not(.correct):not(.wrong){
+  border-color:#975515;background:linear-gradient(#fffbdf,#ffd65e)
+}
+#s-battle .fbbox{background:#e5f9e9;border-width:2px;border-radius:12px;box-shadow:0 2px #23476b}
+#s-battle .fbbox.bad{background:#fff0e6}
+html[data-bt-grade] #s-result{
+  background:linear-gradient(#276c859c,#faffed76 55%,#e5fbdafa),url("assets/thung-lung-binh-tan.webp") center top/cover fixed;
+  padding:16px 14px 35px;color:var(--game-ink);overflow:hidden;
+}
+#s-result .res{
+  margin:20px auto 0;max-width:760px;padding:19px clamp(12px,3vw,24px) 24px;gap:10px;
+  border:3px solid #173050;border-radius:24px;background:linear-gradient(#fffde9,#fff0c9);
+  box-shadow:0 6px #173050,inset 0 0 0 4px #edc971;
+}
+#s-result .res h2{background:#173e60;color:#ffeb8d;text-shadow:0 2px #0c2037;border:2px solid #142a48;border-radius:12px;padding:8px 12px}
+#s-result .res-stage{
+  isolation:isolate;width:min(100%,345px);height:156px;border:2px solid #3d7880;border-radius:19px;
+  background:radial-gradient(ellipse at 50% 20%,#fff9aa,#8ee6cb 64%,#75c8df);
+}
+#s-result .res-stage::before{inset:-15% -7%}
+#s-result .res-stage :is(.hs,.mon){width:133px;max-width:43%}
+#s-result .bigstars{font-size:clamp(42px,10vw,64px)}
+#s-result .stats{gap:6px}
+#s-result .stats .chip{border-width:2px;box-shadow:0 2px #173050;background:#fff7d5}
+#s-result .badge{background:linear-gradient(#fff8be,#ffd965);border-width:2px;color:#173050;padding:5px 12px;animation:none;box-shadow:0 3px #173050}
+#s-result .notes{border-width:2px;background:#fff9e5}
+@media(min-width:960px){
+  #s-battle .main{display:grid;grid-template-columns:minmax(0,1.045fr) minmax(0,1fr);align-items:start}
+  #s-battle .stage{height:clamp(340px,59vh,520px);position:sticky;top:84px}
+}
+@media(max-width:680px){
+  #s-battle .hud{min-height:48px}
+  #s-battle .main{padding:11px 7px 6px;gap:11px}
+  html[data-bt-grade] #s-battle .stage{height:clamp(153px,24svh,195px);border-width:3px;border-radius:16px;box-shadow:0 4px var(--game-shadow)}
+  #s-battle .stage::before{border-radius:13px}
+  #s-battle .stage::after{height:17px}
+  #s-battle .stage .fw{bottom:12px}
+  #s-battle .stage .pet{bottom:11px}
+  #s-battle .stage .bubble{bottom:75%;max-width:135px;font-size:12px;padding:4px 7px}
+  #s-battle .hearts{padding:2px 4px;gap:1px}
+  html[data-bt-grade] #s-battle .qcard{padding:9px 8px 12px;border-radius:16px}
+  #s-battle .qtop{padding:4px;gap:6px}
+  #s-battle .qtext{margin:5px 0 8px}
+  #s-battle .opts{grid-template-columns:1fr;gap:7px}
+  html[data-bt-grade] #s-battle .opt{min-height:45px;padding:6px 8px;align-items:center}
+  #s-battle .opt .ltr{width:30px;height:30px;font-size:17px}
+  #s-battle .opt .ltr + span{padding:0}
+  #s-result .res{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  #s-result .res-stage::before{animation:none}
+  #s-battle .stage,#s-battle .opt{transition:none}
+}
+
+/* Actual level progress, independent of textbook question numbering. */
+#s-battle .qtop .progress-lane{display:flex;flex-direction:column;gap:4px;min-width:55px;max-width:260px;margin-right:auto;line-height:1.2}
+#s-battle .progress-lane progress{width:100%;height:7px;appearance:none;border:0;border-radius:8px;overflow:hidden}
+#s-battle .progress-lane progress::-webkit-progress-bar{background:#102c4c}
+#s-battle .progress-lane progress::-webkit-progress-value{background:#6ce6ba}
+#s-battle .progress-lane progress::-moz-progress-bar{background:#6ce6ba}
+@media(max-width:560px){
+ #s-battle .stage .mon-wrap .bubble{bottom:auto;top:9px;right:47%;max-width:128px;z-index:7;font-size:12px}
+ #s-battle .stage .mon-wrap .bubble::after{right:19px}
+}
+
+/* Canva pixel artwork is the scene inside the playable Làng Thông Tin arena. */
+#s-battle .stage.th-meadow>.scn{visibility:hidden}
+#s-battle .stage.th-meadow::before{
+  background:linear-gradient(0deg,#15274b10,transparent 30%),url("assets/lang-thong-tin-canva.png") center bottom/cover no-repeat;
+  image-rendering:pixelated;
+  border-color:#fff7;box-shadow:inset 0 0 16px #10264055;
+}
+#s-battle .stage.th-meadow::after{display:none}
+#s-battle .stage.th-meadow .fw{bottom:9%}
+#s-battle .stage.th-meadow .pet{bottom:8%}
+#s-battle .stage.th-meadow .hs img{
+  filter:drop-shadow(0 3px 0 #152946) drop-shadow(1px 0 0 #fff8da);
+}
+#s-battle .stage.th-meadow .mon-wrap .mon{
+  filter:drop-shadow(0 3px 0 #152946) drop-shadow(1px 0 0 #fff8da);
+}
+#s-battle .stage.th-meadow .mon-wrap .mon.hurt{
+  filter:brightness(1.35) saturate(1.6) drop-shadow(0 0 9px #fff);
+}
+#s-battle .stage.th-meadow .amb i{filter:drop-shadow(0 1px 1px #172d47)}
+#s-battle .stage.th-meadow .amb::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 16% 38%,#fff6bc 0 2px,#ffd96b80 3px,transparent 6px),
+             radial-gradient(circle at 78% 58%,#fff6bc 0 2px,#ffd96b80 3px,transparent 6px),
+             radial-gradient(circle at 50% 26%,#fff6bc 0 1px,#ffd96b80 2px,transparent 5px);
+  animation:lang-thong-tin-light 3.8s ease-in-out infinite alternate;
+}
+@keyframes lang-thong-tin-light{from{opacity:.15;transform:translateY(0)}to{opacity:.85;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){#s-battle .stage.th-meadow .amb::after{animation:none;opacity:.5}}
+
+/* Clear indoor alternative for the meadow encounters. The art fills the game pane. */
+#s-battle .stage.th-meadow{
+  background:#c8f1eb;
+}
+#s-battle .stage.th-meadow::before{
+  background:#c8f1eb url("assets/tram-tin-hoc-canva.png") center/100% 100% no-repeat;
+  image-rendering:auto;box-shadow:inset 0 0 9px #14334e30;
+}
+#s-battle .stage.th-meadow::after{
+  content:"TRẠM TIN HỌC";display:grid;place-items:center;
+  position:absolute;left:31%;right:32%;top:13.5%;bottom:auto;height:21%;z-index:3;
+  background:none;border:0;color:#285372;letter-spacing:.06em;
+  font:950 clamp(10px,1.4vw,20px)/1 "Segoe UI",sans-serif;pointer-events:none;
+}
+#s-battle .stage.th-meadow .fw{bottom:8%}
+#s-battle .stage.th-meadow .pet{bottom:7%}
+#s-battle .stage.th-meadow .mon-wrap::before{
+  content:"";position:absolute;left:23%;right:23%;bottom:1%;height:7%;
+  border-radius:50%;background:#14334326;
+}
+#s-battle .stage.th-meadow .amb > i{display:none}
+#s-battle .stage.th-meadow .amb::after{
+  background:radial-gradient(circle at 39% 58%,#effff7 0 2px,#7edacd86 3px,transparent 6px),
+             radial-gradient(circle at 61% 57%,#effff7 0 1.5px,#7edacd86 2.5px,transparent 5px);
+  animation-duration:4.4s;
+}
+@media(max-width:560px){
+ #s-battle .stage.th-meadow .mon-wrap .bubble{right:47%;max-width:112px;font-size:11px}
+ #s-battle .stage.th-meadow::after{font-size:clamp(8px,2.4vw,12px)}
+}
+#s-battle .stage.th-meadow::after{
+ left:31.2%;right:31.4%;top:12.1%;height:25.3%;
+ border:3px solid #408481;border-radius:6px;background:#fbfffe;
+ box-shadow:0 3px 0 #215d5a35,inset 0 0 0 3px #d2f0e7;
+}
+@media(max-width:560px){#s-battle .stage.th-meadow::after{border-width:2px;box-shadow:0 2px 0 #215d5a35,inset 0 0 0 2px #d2f0e7}}
+#s-battle .stage.th-meadow::after{z-index:2}
+@media(max-width:560px){#s-battle .stage.th-meadow .mon-wrap .bubble{top:23px;right:66%}}

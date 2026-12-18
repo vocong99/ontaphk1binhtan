@@ -1,0 +1,65 @@
+#s-map .journey{width:min(1120px,calc(100% - 38px));margin:19px auto 0;padding:0 0 18px}
+#s-map .journey-banner{
+ display:grid;grid-template-columns:1fr minmax(230px,300px);align-items:center;gap:10px 18px;
+ padding:12px 18px 20px;margin-bottom:14px;border:3px solid #173050;border-radius:19px;
+ background:linear-gradient(90deg,#0d294de8,#1a547edf),url("assets/thung-lung-binh-tan.webp") center 39%/cover;
+ color:#fff8e1;box-shadow:0 5px #173050;position:relative;overflow:hidden;
+}
+#s-map .journey-banner::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:url("assets/san-co-arcade.svg") center top/95px 27px repeat-x;pointer-events:none}
+#s-map .journey-kicker{font-weight:900;font-size:clamp(.65rem,1.4vw,.82rem);letter-spacing:.07em;color:#95f6db}
+#s-map .journey-banner h2{font-size:clamp(1.6rem,4.5vw,2.6rem);line-height:1.01;margin:3px 0 5px;color:#ffe269;text-shadow:0 2px 0 #132f50}
+#s-map .journey-banner p{margin:0;color:#e9f8ff;font-size:clamp(.79rem,1.7vw,1rem)}
+#s-map .journey-summary{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+#s-map .journey-meter{flex:1;text-align:center;color:#fff8e1;line-height:1.13}
+#s-map .journey-meter b{font-size:.75rem}
+#s-map .journey-meter progress{width:100%;min-width:85px;height:8px;border:0;border-radius:8px;display:block;margin-top:4px;overflow:hidden;appearance:none}
+#s-map .journey-meter progress::-webkit-progress-bar{background:#224b6a}
+#s-map .journey-meter progress::-webkit-progress-value{background:#70edc8}
+#s-map .journey-meter progress::-moz-progress-bar{background:#70edc8}
+#s-map .journey-summary .btn{font-size:.9rem;padding:7px 10px;border-width:2px;border-radius:11px}
+#s-map .level-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#s-map button.level-card{
+ position:static;transform:none;display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;min-width:0;
+ background:#fff8de;color:#173050;text-align:left;border:2px solid #173050;border-radius:15px;overflow:hidden;
+ box-shadow:0 4px #173050;padding:0;font-family:inherit;transition:translate .13s,box-shadow .13s;
+}
+#s-map button.level-card:hover{translate:0 -2px;box-shadow:0 6px #173050}
+#s-map button.level-card:active{translate:0 2px;box-shadow:0 2px #173050}
+#s-map button.level-card:focus-visible{outline:3px solid #a32915;outline-offset:2px}
+#s-map .level-card.featured{border-color:#563306;box-shadow:0 4px #563306,0 0 0 2px #ffe85d}
+#s-map .level-card.finale{grid-column:span 2}
+#s-map .level-art{display:block;height:94px;position:relative;overflow:hidden;border-bottom:2px solid #173050}
+#s-map .level-art>.scn{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+#s-map .level-art>.mon{position:absolute;right:4%;bottom:-3px;height:95%;width:auto;max-width:56%;filter:drop-shadow(0 3px #17305055)}
+#s-map .level-card.locked .level-art>.scn{filter:saturate(.58)}
+#s-map .level-card.locked .level-art>.mon{opacity:.63}
+#s-map .level-no,#s-map .level-state{position:absolute;z-index:2;text-align:center;border:2px solid #173050;box-shadow:0 2px #173050;background:#fff8df}
+#s-map .level-no{left:7px;top:7px;padding:3px 7px;border-radius:8px;font-size:.68rem;font-weight:950;letter-spacing:.04em}
+#s-map .level-state{bottom:6px;left:7px;border-radius:8px;padding:1px 5px;font-size:.8rem}
+#s-map .level-card.done .level-state{background:#b5ffe3;color:#145644}
+#s-map .level-card.featured .level-no{background:#ffdf55}
+#s-map .level-card.finale .level-no{background:#ead6ff}
+#s-map .level-copy,#s-map .level-footer{display:block;padding:6px 9px;min-width:0}
+#s-map .level-copy{flex:1}
+#s-map .level-copy strong{display:block;font-size:clamp(.93rem,1.65vw,1.13rem);line-height:1.18;font-weight:950}
+#s-map .level-copy span{display:block;margin-top:2px;font-size:.76rem;color:#294c69;line-height:1.2}
+#s-map .level-footer{display:flex;align-items:center;justify-content:space-between;gap:5px;background:#f5e6bb;border-top:1px solid #e4d299;padding-top:4px;padding-bottom:4px}
+#s-map .level-stars{font-size:clamp(.79rem,1.7vw,1.15rem);line-height:1;color:#516a79;white-space:nowrap}
+#s-map .level-stars b{color:#a45f00}
+#s-map .level-action{padding:2px 7px;font-size:.75rem;white-space:nowrap;background:#ffdb62;color:#193251;border:1px solid #173050;border-radius:7px}
+#s-map .level-card.done .level-action{background:#acefd1}
+#s-map .level-card.locked .level-action{background:#edf1ee;color:#42566b}
+@media(max-width:900px){#s-map .level-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#s-map .level-card.finale{grid-column:auto}}
+@media(max-width:650px){
+ #s-map .journey{width:calc(100% - 22px);margin-top:12px}
+ #s-map .journey-banner{grid-template-columns:1fr;gap:7px;padding:8px 10px 20px}
+ #s-map .journey-summary{justify-content:space-between}
+ #s-map .journey-meter{text-align:left}
+ #s-map .level-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #s-map .level-card.finale{grid-column:span 2}
+ #s-map .level-art{height:77px}
+ #s-map .level-copy{padding:5px 7px}
+ #s-map .level-footer{padding-inline:6px}
+ #s-map .level-action{font-size:.68rem;padding:2px 4px}
+}
+@media(prefers-reduced-motion:reduce){#s-map .level-card,#s-map .level-art *{animation:none!important;transition:none!important}}

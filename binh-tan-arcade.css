@@ -1,0 +1,209 @@
+/* Bình Tân Arcade: visual layer only. Matches the existing companion game. */
+:root{--arc-ink:#173050;--arc-deep:#0d2442;--arc-cream:#fff8df;--arc-edge:#f2ce84;--arc-gold:#ffc82e;--arc-aqua:#51e2c4;--arc-sky:#88ddfc;--arc-sea:#18a999;--arc-accent:#ffbe31}
+html[data-bt-grade="4"]{--arc-accent:#55dab8}
+html[data-bt-grade="5"]{--arc-accent:#d4b0ff}
+html[data-bt-grade]{--ink:var(--arc-ink);--ink2:#385775;--card:#fffaf0}
+html[data-bt-grade] body{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--arc-ink)}
+html[data-bt-home] body{color-scheme:light;color:var(--arc-ink);background:radial-gradient(ellipse at 10% 0,#ddf9ff 0,transparent 58%),linear-gradient(#77d7f8 0,#d3f9ff 44%,#d5fff1 74%,#e9ffdb);min-height:100vh}
+html[data-bt-home] .mast{color:#173050;font-size:.87rem;font-weight:950}
+html[data-bt-home] .hero{align-items:center;border:3px solid var(--arc-ink);border-radius:24px;margin-top:13px;padding:16px clamp(12px,3vw,30px);background:radial-gradient(circle at 81% 8%,#2a7d9d,transparent 50%),linear-gradient(130deg,#102748,#135676);color:#fff;box-shadow:0 6px var(--arc-ink),inset 0 0 0 3px #a2f2eb48}
+html[data-bt-home] .hero h1{font-size:clamp(2.15rem,6.2vw,4.1rem);letter-spacing:-.055em;margin:8px 0 12px;text-shadow:0 4px #081b31}
+html[data-bt-home] .hero h1 span{color:#ffda54}
+html[data-bt-home] .hero .eyebrow{color:#87f3d6}
+html[data-bt-home] .hero p:not(.eyebrow){color:#effbff}
+html[data-bt-home] .section-head span,html[data-bt-home] footer{color:#315570}
+html[data-bt-home] .card{--accent:var(--arc-gold);--tint:#ffce53;color:var(--arc-ink);background:#fff8df;border:3px solid var(--arc-ink);box-shadow:0 5px var(--arc-ink)}
+html[data-bt-home] .card.c4{--accent:#7ef0cf;--tint:#56e2bb}
+html[data-bt-home] .card.c5{--accent:#dabfff;--tint:#c6a7ff}
+html[data-bt-home] .art{background:radial-gradient(circle,#fff8 1px,transparent 2px),linear-gradient(155deg,#fffadd,var(--tint));background-size:19px 19px,100%;border-bottom:2px solid #17305046}
+html[data-bt-home] .tag{border:2px solid var(--arc-ink);background:#fff7d8}
+html[data-bt-home] .content p{color:#355570}
+html[data-bt-home] .status{color:#235b60;font-weight:950}
+html[data-bt-home] .go{background:linear-gradient(#fff5ae,var(--accent) 68%);color:#173050;border:2px solid var(--arc-ink);box-shadow:inset 0 -3px #17305028,0 2px var(--arc-ink);font-weight:950}
+html[data-bt-home] .route{border:2px solid var(--arc-ink);background:var(--arc-cream);box-shadow:0 3px var(--arc-ink)}
+html[data-bt-home] .route i{background:#c7f5e7;color:var(--arc-ink)}
+html[data-bt-home] .route small,html[data-bt-home] .route b{color:#315570}
+html[data-bt-home] a:focus-visible{outline:3px solid #c44125;outline-offset:3px}
+#s-title{background:radial-gradient(circle at 90% 10%,#fff7a4,transparent 27%),linear-gradient(174deg,#76d7f9,#d8f8ff 56%,#aaf0d6);color:var(--arc-ink)}
+#s-title .logo{color:#fff;background:radial-gradient(ellipse at 90% 60%,#178a8b,transparent 54%),linear-gradient(145deg,#112847,#194e73);border:3px solid var(--arc-ink);box-shadow:0 5px var(--arc-ink),inset 0 0 0 3px #72dff24a}
+#s-title .logo h1{color:#fff;text-shadow:0 3px var(--arc-deep)}
+#s-title .logo h1 em,#s-title .l-top{color:var(--arc-accent)}
+#s-title .l-sub{color:#e3f9ff}
+#s-title .story,#s-title .title-wrap>div:has(+ .hero-pick),#s-title .namebox{color:var(--arc-ink)}
+#s-title .hcard{border:2px solid var(--arc-ink);color:var(--arc-ink);background:linear-gradient(#fffef1,#fff0ba);box-shadow:0 3px var(--arc-ink),inset 0 -3px #e7c783}
+#s-title .hcard.sel{background:linear-gradient(#e1fff3,#86f4d3);border-color:var(--arc-ink);box-shadow:0 3px var(--arc-ink),inset 0 -3px #35aa91}
+#s-title .namebox input{background:#fffefa;color:var(--arc-ink);border:2px solid var(--arc-ink)}
+#s-title .namebox input::placeholder{color:#5d6f86}
+#s-title .title-wrap :is(.btn,.iconbtn),body[data-scr="s-title"] #homeLink{color:var(--arc-ink);background:#fff7db;border:2px solid var(--arc-ink);box-shadow:0 3px var(--arc-ink)}
+#s-title .title-wrap .btn.green{background:linear-gradient(#fff66d,#ffc43f 65%,#ffa522);border-color:var(--arc-ink);color:var(--arc-ink);box-shadow:0 3px var(--arc-ink),inset 0 -3px #e8821e}
+#s-title .title-wrap .btn.ghost,#s-title .title-wrap .iconbtn,body[data-scr="s-title"] #homeLink:hover{color:var(--arc-ink);background:#fff7db}
+#s-title :is(button,input):focus-visible,body[data-scr="s-title"] #homeLink:focus-visible{outline:3px solid #c44125;outline-offset:3px}
+#s-map{background:radial-gradient(ellipse at 18% 18%,#fff8bf,transparent 28%),linear-gradient(#75d7fb,#dcfaff 33%,#abf0d1 72%,#d5d5ff)}
+#s-map .mhead,#s-battle .hud{background:linear-gradient(#1c5378,#153755);color:#fff;border-bottom:3px solid var(--arc-ink);box-shadow:0 4px #17305034}
+#s-map .mhead small,#s-battle .hud small{color:#d7f5ff}
+#s-map .avatar{background:#ffe079;border-color:#7cefd5}
+#s-map .chip,#s-battle .chip{background:#fff7d9;color:var(--arc-ink);border:2px solid var(--arc-ink);box-shadow:inset 0 -2px #e7c592}
+#s-map .maptitle{width:min(680px,calc(100% - 24px));margin:14px auto 10px;padding:10px 12px;background:linear-gradient(#fff9df,#ffeab2);border:3px solid var(--arc-ink);border-radius:19px;box-shadow:0 4px var(--arc-ink)}
+#s-map .mapbox{width:min(calc(100% - 20px),650px);background:radial-gradient(circle,#fff8 1px,transparent 2px),linear-gradient(#d3fbff,#abf7d7 55%,#e1d9ff);background-size:23px 23px,100%;border-radius:27px;outline:2px dashed #36959d8c;outline-offset:-6px}
+#s-map .mapbox>svg path:first-child{stroke:#fff0aa;opacity:.98}
+#s-map .mapbox>svg path:nth-child(2){stroke:#16665f;opacity:.8}
+#s-map .n-ico{background:radial-gradient(circle at 34% 17%,#fffce4,var(--bg,#fff) 63%);box-shadow:0 5px var(--arc-ink),inset 0 -5px #18345929}
+#s-map .node.open .n-ico{outline:3px solid #fff18b;outline-offset:1px}
+#s-map .node.done .n-ico{outline:3px solid #2ba78c;outline-offset:1px}
+#s-map .node.locked .n-ico{background:#c3cbd0;opacity:1;filter:none}
+#s-map .n-num{background:#ffcd4a}
+#s-map .n-name{background:#fff9e4;box-shadow:0 2px var(--arc-ink)}
+#s-map .n-stars{color:#637993}
+#s-battle{background:radial-gradient(ellipse at 75% 0,#ffefd0,transparent 60%),linear-gradient(#a5ebff,#d9f9eb);padding-bottom:24px}
+#s-battle .stage{box-shadow:0 6px var(--arc-ink),inset 0 0 0 2px #e5fbff}
+#s-battle .hpbar{background:#fff9dc}
+#s-battle .qcard,#s-result .badge,.mbox,#s-test .test-card{background:linear-gradient(#fffef3,#fff7de);box-shadow:0 5px var(--arc-ink),inset 0 0 0 3px var(--arc-edge)}
+#s-battle .qnum,#s-test .qnum{background:#ffe070;color:var(--arc-ink);text-shadow:none}
+#s-battle .qnum.boss,#s-test .qnum.boss{background:#d9c3fd}
+#s-battle .opt{padding:8px 11px;border-width:2px;box-shadow:0 3px var(--arc-ink);background:linear-gradient(#fffef6,#fffbec)}
+#s-battle .opt:is(:hover,:focus-visible):not(.correct):not(.wrong){background:#fff0b8}
+#s-battle .opt.correct{background:#c5f6df;border-color:#186d50;box-shadow:0 3px #186d50}
+#s-battle .opt.wrong{background:#ffe1dc;border-color:#ad352f;box-shadow:0 3px #ad352f}
+#s-battle .ltr{color:#173050;background:var(--tile,#b6eaff);text-shadow:none;border-width:2px}
+#s-battle .opt.c1{--tile:#ffbdcb}#s-battle .opt.c2{--tile:#ffdb75}#s-battle .opt.c3{--tile:#d2bcff}
+#s-battle .tag,.mbox .tag{color:#173050;background:#b9edfb;border-radius:9px}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn{color:#173050;text-shadow:none}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn.green{background:linear-gradient(#acffe3,#50e2bc);box-shadow:inset 0 -4px #26af9b,0 4px var(--arc-ink)}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn:is(.yellow,.orange){background:linear-gradient(#fff496,#ffc632);box-shadow:inset 0 -4px #e88d24,0 4px var(--arc-ink)}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn.pink{background:#ffbfd7}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn.purple{background:#d9c5ff}
+html[data-bt-grade] :is(#s-map,#s-battle,#s-result,#s-test,#modal,#s-cert) .btn:active{box-shadow:0 1px var(--arc-ink)}
+html[data-bt-grade] :is(button,a,textarea,input):focus-visible{outline:3px solid #c44125;outline-offset:3px}
+#s-result,#s-cert{background:radial-gradient(ellipse at 50% 0,#fff8aa,transparent 54%),linear-gradient(#8eddf7,#d4faea 75%,#eedfff)}
+#s-result .bigstars span.on{color:#ffcd38}
+#s-result .res h2,#s-cert .cert h2{color:#173050}
+#s-result details.notes{background:#fff9e3}
+#s-cert .cert{border-color:#c48a19;box-shadow:0 6px var(--arc-ink);background:#fffdf0}
+#s-cert .cert .nm{color:#255680;max-width:100%;overflow-wrap:anywhere}
+#modal{background:#102c4ec7}
+.mbox .tab.on,.mbox .item.eq{background:#9af3d6}
+.mbox .prev{background:linear-gradient(#a9eeff,#fcf6bd)}
+.mbox .item:not(.eq){background:#fffdf1}
+#s-test{background:linear-gradient(#c1f1ff,#eaffea);color:#173050}
+#s-test .test-h{padding:10px;background:linear-gradient(#20577b,#173e60);color:#fff;border-radius:18px;border:3px solid var(--arc-ink);box-shadow:0 4px var(--arc-ink)}
+#s-test .test-h p{color:#e1faff}
+html[data-bt-test] body{background:linear-gradient(#adf0fe,#e4fff0)}
+html[data-bt-test] header{background:#194c70;border-color:var(--arc-ink);box-shadow:0 3px var(--arc-ink)}
+html[data-bt-test] header .b{background:#fff8df;color:var(--arc-ink);border:2px solid var(--arc-ink);box-shadow:0 2px var(--arc-ink)}
+html[data-bt-test] .empty div{background:#fff8df;color:var(--arc-ink);padding:12px;border:3px solid var(--arc-ink);border-radius:20px;box-shadow:0 4px var(--arc-ink)}
+@media(max-width:560px){#s-map .mhead,#s-battle .hud{gap:6px;padding:6px}#s-map .mtools{gap:4px}#s-map .chip,#s-battle .chip{padding:2px 6px;font-size:13px}#s-map .mapbox .n-ico{min-width:51px;width:17vw}#s-map .mdec{font-size:clamp(11px,4vw,21px)!important}#s-battle .stage{height:clamp(150px,28svh,228px)}#s-battle .qcard{padding:11px}#s-battle .hpbar{right:6px;top:6px;padding:3px 7px}}
+@media(prefers-reduced-motion:reduce){html *,html *::before,html *::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{#s-cert{background:#fff}#s-cert .cert{box-shadow:none}#homeLink{display:none!important}}
+#s-map .mhead .iconbtn,#s-battle .hud .iconbtn{color:var(--arc-ink);background:#fff8df}
+@media(min-width:701px) and (max-height:760px){
+ html[data-bt-home] .mast{padding-top:16px}
+ html[data-bt-home] .hero{padding-top:11px;padding-bottom:13px}
+ html[data-bt-home] .hero h1{font-size:clamp(2.6rem,5.8vw,3.65rem)}
+ html[data-bt-home] .art{height:113px}
+ html[data-bt-home] .art img{width:108px;height:108px}
+ html[data-bt-home] .section-head{margin-top:16px}
+ html[data-bt-home] .content{padding-top:8px;padding-bottom:10px}
+}
+
+/* Full-bleed village world, using the companion game's original landscape. */
+html[data-bt-home] body,html[data-bt-grade] #s-title{
+ background-color:#e1fbd9;
+ background-image:linear-gradient(to bottom,#cffff000 0 45%,#e3fcd962 65%,#ecffdf 95%),url("assets/thung-lung-binh-tan.webp");
+ background-size:100% min(820px,100dvh),auto max(650px,100svh);
+ background-repeat:no-repeat;
+ background-position:center top;
+}
+html[data-bt-home] .mast{padding-top:14px;color:#173050;font-weight:950;text-shadow:0 1px 2px #fff}
+html[data-bt-home] .hero{
+ isolation:isolate;position:relative;display:block;text-align:center;background:none;border:0;box-shadow:none;
+ min-height:240px;margin-top:4px;padding:12px 8px 22px;color:#173050;
+}
+html[data-bt-home] .hero h1{
+ position:relative;z-index:1;font-weight:1000;font-size:clamp(2.7rem,9vw,6.75rem);line-height:.93;
+ margin:12px auto 14px;text-transform:uppercase;letter-spacing:-.065em;color:#fffdf0;
+ -webkit-text-stroke:clamp(3px,.72vw,10px) #143050;paint-order:stroke fill;
+ text-shadow:0 .065em #3b9ecb,0 .125em #143050,0 .16em #0c234144;
+}
+html[data-bt-home] .hero h1 span{color:#ffe04d}
+html[data-bt-home] .hero .eyebrow{
+ display:inline-block;font-size:clamp(.64rem,1.45vw,.89rem);padding:3px 12px;border-radius:99px;
+ background:#fff9da;color:#173050;border:2px solid #173050;box-shadow:0 2px #173050;
+}
+html[data-bt-home] .hero p:not(.eyebrow){
+ position:relative;z-index:1;display:table;margin:19px auto 0;padding:4px 12px;border-radius:10px;
+ color:#173050;background:#fff8dfee;font-size:clamp(.83rem,1.6vw,1.11rem);font-weight:850;
+ border:2px solid #173050;box-shadow:0 2px #173050;
+}
+.sky-party{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:visible}
+.scene-kid{
+ position:absolute;width:clamp(72px,14.5vw,190px);height:auto;bottom:-32px;
+ filter:drop-shadow(0 4px 0 #16343b60);animation:arc-float 4.2s ease-in-out infinite alternate;
+}
+.kid-bin{left:2.7%;transform:rotate(-7deg)}.kid-mit{right:2.9%;transform:rotate(7deg);animation-delay:-1.6s}
+.scene-spark{position:absolute;color:#fff6a5;text-shadow:1px 2px #ad702c,0 0 10px #fff98c;font-size:34px;animation:arc-star 2.7s ease-in-out infinite alternate}
+.scene-spark.one{left:14%;top:26%}.scene-spark.two{right:11%;top:36%;animation-delay:-1s}.scene-spark.three{left:22%;top:73%;font-size:20px;animation-delay:-.5s}
+@keyframes arc-float{from{translate:0 0}to{translate:0 -7px}}
+@keyframes arc-star{from{scale:.65;opacity:.6}to{scale:1.16;opacity:1}}
+html[data-bt-home] .section-head{
+ position:relative;margin:6px 0 10px;border-radius:17px 17px 0 0;
+ min-height:68px;padding:21px 12px 6px;background:url("assets/san-co-arcade.svg") top left/224px 64px repeat-x;
+ align-items:flex-end;
+}
+html[data-bt-home] .section-head h2,html[data-bt-home] .section-head span{
+ color:#173050;background:#fff9de;border:2px solid #173050;border-radius:9px;padding:4px 10px;
+ box-shadow:0 2px #173050;
+}
+html[data-bt-home] .card{border-radius:18px}
+html[data-bt-home] .art{height:120px}
+html[data-bt-home] .art img{width:108px;height:108px}
+html[data-bt-grade] #s-title .logo{
+ background:linear-gradient(95deg,#102747f1 13%,#173c5ac4 59%,#10385446),url("assets/thung-lung-binh-tan.webp") center 42%/cover;
+}
+html[data-bt-grade] #s-title .title-wrap{
+ padding-inline:12px;border-radius:0 0 21px 21px;background:linear-gradient(transparent 28%,#fff2d1dd 48%,#fff8e1f7 84%);
+}
+html[data-bt-grade] #s-title .story,html[data-bt-grade] #s-title .title-wrap>div:has(+ .hero-pick){
+ background:#fff8d9f7;border-radius:10px;padding:5px 10px;
+}
+#s-map{
+ background:linear-gradient(#c9fbff45,#fffbe676 62%,#e4ffdec9),url("assets/thung-lung-binh-tan.webp") center top/auto 830px no-repeat,#e5ffda;
+}
+#s-map .mapbox{background:radial-gradient(circle,#fff8 1px,transparent 2px),linear-gradient(#c0f9eed8,#a3ebacf1 55%,#fff3c3f5);background-size:23px 23px,100%}
+#s-result,#s-cert{
+ background:linear-gradient(#f2ffdc98,#fff7d5e8),url("assets/thung-lung-binh-tan.webp") center top/cover fixed;
+}
+@media(min-width:701px) and (max-height:720px){
+ html[data-bt-home] .hero{min-height:204px;padding-bottom:15px}
+ html[data-bt-home] .hero h1{font-size:clamp(2.8rem,7vw,5.65rem)}
+ html[data-bt-home] .section-head{min-height:54px;background-size:183px 52px;padding-top:13px}
+ html[data-bt-home] .art{height:97px}
+ html[data-bt-home] .art img{height:93px;width:93px}
+}
+@media(max-width:700px){
+ html[data-bt-home] .hero{min-height:200px;padding:9px 0 11px}
+ html[data-bt-home] .hero h1{font-size:clamp(2.4rem,9.4vw,3.7rem)}
+ html[data-bt-home] .hero p:not(.eyebrow){margin:15px auto 0;font-size:.79rem;padding:3px 8px;max-width:230px}
+ html[data-bt-home] .section-head{min-height:52px;margin-top:5px;background-size:182px 52px;padding:14px 9px 4px}
+ html[data-bt-home] .section-head h2{font-size:1rem;padding:2px 8px}
+ .scene-kid{bottom:-16px;width:clamp(54px,16vw,92px)}
+ .kid-bin{left:-8px}.kid-mit{right:-8px}
+ .scene-spark.one{left:7%;top:29%;font-size:19px}.scene-spark.two{right:3%;top:25%;font-size:19px}.scene-spark.three{display:none}
+ html[data-bt-home] .art{height:auto;min-height:125px}
+ html[data-bt-home] .art img{width:94%;height:auto;max-height:100px}
+ html[data-bt-grade] #s-title .title-wrap{padding-inline:5px}
+}
+@media(prefers-reduced-motion:reduce){.scene-kid,.scene-spark{animation:none!important}}
+@media print {#s-cert{background:#fff}}
+@media(min-width:701px){
+ html[data-bt-home] body,html[data-bt-grade] #s-title{
+  background-size:100% max(650px,56.47vw),max(100%,1152px) auto;
+ }
+}
+@media(max-width:700px){
+ html[data-bt-home] body,html[data-bt-grade] #s-title{
+  background-size:100% max(650px,100svh),auto max(650px,100svh);background-color:#ecffdf;
+ }
+ html[data-bt-home] .art{border-bottom:0;border-right:2px solid #17305046}
+}
+
+@media(min-width:1000px){.kid-bin{left:0}.kid-mit{right:0}html[data-bt-home] .hero h1{font-size:clamp(2.8rem,8vw,6.25rem)}}

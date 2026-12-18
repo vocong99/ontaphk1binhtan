@@ -486,6 +486,11 @@ body[data-scr="s-battle"] #homeLink,.testmode #homeLink{display:none}
 }
 </style>
 <link rel="stylesheet" href="binh-tan-theme.css">
+<link rel="stylesheet" href="binh-tan-arcade.css">
+<link rel="stylesheet" href="binh-tan-levels.css">
+<link rel="stylesheet" href="binh-tan-battle.css">
+<link rel="stylesheet" href="binh-tan-xuong.css">
+<link rel="stylesheet" href="binh-tan-canh-game.css">
 </head>
 <body>
 <div id="app">
@@ -733,30 +738,46 @@ function renderTitle(){
 function renderMap(noScroll){
   musicStart('map');
   const el=$('#s-map'),stars=totalStars();
-  const cur=WORLDS.findIndex((w,i)=>unlocked(i)&&!done(w.id)); const mk=cur<0?6:cur;
-  let path=''; const P=WORLDS.map(w=>w.pos);
-  path=`M${P[0][0]} ${P[0][1]}`+P.slice(1).map((p,i)=>{const a=P[i],dy=(p[1]-a[1])/2;return ` C${a[0]} ${a[1]+dy}, ${p[0]} ${p[1]-dy}, ${p[0]} ${p[1]}`}).join('');
-  const dec=[['🌳',45,60,40],['🌷',300,70,30],['☁️',520,40,46],['🏙️',560,150,34],['🌲',60,260,40],['🌲',230,300,32],['🌸',560,330,30],['🐦',330,410,28],['🌴',70,520,40],['🐚',300,560,26],['🐟',560,600,32],['🌊',60,700,36],['⭐',300,690,30],['📦',90,820,32],['🦇',520,860,32],['✨',300,420,26],['🍄',540,430,28]];
+  const finished=WORLDS.filter(w=>done(w.id)).length;
+  const firstOpen=WORLDS.findIndex((w,i)=>unlocked(i)&&!done(w.id));
+  const featured=firstOpen<0?WORLDS.length-1:firstOpen;
   el.innerHTML=`
   <div class="mhead">
     <div class="me"><div class="avatar">${heroSVG(S.hero,S.eq,'')}</div><div><b>${esc(S.name||'Bé Tin Học')}</b><small>${titleFor(stars)}</small></div></div>
     <div class="mtools"><span class="chip">🪙 ${S.coins}</span><span class="chip">⭐ ${stars}/21</span>
-      <button class="iconbtn sm" data-a="togMusic" aria-label="Nhạc nền">🎵</button><button class="btn yellow" data-a="wardrobe" style="padding:6px 14px">🛍️ <span>Tủ đồ</span></button>
+      <button class="iconbtn sm" data-a="togMusic" aria-label="Nhạc nền">🎵</button><button class="btn yellow" data-a="wardrobe" aria-label="Tủ đồ" style="padding:6px 14px">🛍️ <span>Tủ đồ</span></button>
       <button class="iconbtn" data-a="settings" aria-label="Cài đặt">⚙️</button></div>
   </div>
-  <div class="maptitle"><h2>🗺️ Bản đồ Vương quốc Tin Học</h2><p>Chạm vào màn chơi đang sáng để bắt đầu!</p></div>
-  <div class="mapbox">
-    <svg viewBox="0 0 600 900" aria-hidden="true"><path d="${path}" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" opacity=".7"/><path d="${path}" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16" opacity=".85"/>${WORLDS.map(w=>`<ellipse cx="${w.pos[0]}" cy="${w.pos[1]+26}" rx="96" ry="${w.boss?62:50}" fill="${w.bg}" opacity=".55"/>`).join('')}</svg>
-    ${dec.map(d=>`<span class="mdec ${['☁️','🐦','🦇'].includes(d[0])?'dr':['✨','⭐'].includes(d[0])?'tw':''}" style="left:${d[1]/6}%;top:${d[2]/9}%;font-size:${d[3]}px">${d[0]}</span>`).join('')}
-    ${WORLDS.map((w,i)=>{const st=(S.prog[w.id]||{}).stars||0,un=unlocked(i),dn=done(w.id),cls=!un?'locked':dn?'done':'open';
-      return `<button class="node ${cls}" data-a="world" data-v="${i}" style="left:${w.pos[0]/6}%;top:${w.pos[1]/9}%;--bg:${w.bg}" aria-label="${esc(w.name)}">
-        <span class="n-ico">${un?w.emoji:'🔒'}<span class="n-num">${w.id}</span>${i===mk?`<span class="marker">${heroSVG(S.hero,S.eq,'happy')}</span>`:''}</span>
-        <span class="n-stars">${[1,2,3].map(k=>k<=st?'<b>★</b>':'★').join('')}</span>
-        <span class="n-name">${esc(w.name)}</span></button>`;}).join('')}
-  </div>
-  <div class="row" style="justify-content:center;margin-top:10px">${allDone()?'<button class="btn pink big" data-a="cert">🏆 Nhận Giấy chứng nhận</button>':''}</div>`;
+  <section class="journey" aria-labelledby="journeyTitle">
+    <div class="journey-banner">
+      <div><span class="journey-kicker">VƯƠNG QUỐC TIN HỌC</span><h2 id="journeyTitle">Chọn màn phiêu lưu</h2><p>Thắng mỗi màn để mở đường đến màn tiếp theo.</p></div>
+      <div class="journey-summary">
+        <div class="journey-meter"><b>${finished}/${WORLDS.length} màn hoàn thành</b>
+          <progress value="${finished}" max="${WORLDS.length}" aria-label="Số màn hoàn thành"></progress>
+        </div>
+        ${allDone()?'<button class="btn yellow" data-a="cert">🏆 Giấy chứng nhận</button>':`<button class="btn yellow" data-a="world" data-v="${featured}">▶ Vào màn ${featured+1}</button>`}
+      </div>
+    </div>
+    <div class="level-grid" aria-label="Danh sách 7 màn">
+      ${WORLDS.map((w,i)=>{
+        const st=(S.prog[w.id]||{}).stars||0, un=unlocked(i), dn=done(w.id);
+        const state=!un?'locked':dn?'done':'open';
+        const label=!un?'Chưa mở':dn?'Chơi lại':i===featured?'Bắt đầu':'Vào màn';
+        const hint=!un?(w.boss?'Hoàn thành 6 màn trước':'Hoàn thành màn trước'):dn?'Đã hoàn thành':i===featured?'Màn kế tiếp':'Đã mở';
+        return `<button type="button" class="node level-card ${state}${w.boss?' finale':''}${i===featured&&un&&!dn?' featured':''}" data-a="world" data-v="${i}"
+          aria-label="Màn ${i+1}, ${esc(w.name)}. ${hint}. ${st} trên 3 sao.">
+          <span class="level-art th-${w.theme}" data-world="${w.id}" aria-hidden="true">${scenery(w.theme)}${monSVG(w.mon,w.color)}
+            <span class="level-no">${w.boss?'TRÙM CUỐI':`MÀN ${String(i+1).padStart(2,'0')}`}</span>
+            <span class="level-state">${!un?'🔒':dn?'✓':'▶'}</span>
+          </span>
+          <span class="level-copy"><strong>${esc(w.name)}</strong><span>${esc(w.lesson)}</span></span>
+          <span class="level-footer"><span class="level-stars" aria-hidden="true">${[1,2,3].map(k=>k<=st?'<b>★</b>':'☆').join('')}</span>
+            <span class="level-action">${label}</span></span>
+        </button>`;
+      }).join('')}
+    </div>
+  </section>`;
   show('s-map');syncMusicBtn();
-  if(!noScroll)setTimeout(()=>{const n=$$('.node')[mk];if(n)n.scrollIntoView({block:'center',behavior:'smooth'});},120);
 }
 function worldIntro(i){
   const w=WORLDS[i],st=(S.prog[w.id]||{}).stars||0;
@@ -777,7 +798,7 @@ function shell(w){
     <div class="hud-title"><b>${w.emoji} ${esc(w.name)}</b><small>${esc(w.lesson)}</small></div>
     ${w.boss?'':'<div class="hearts" id="hearts"></div>'}<button class="iconbtn sm" data-a="togMusic" aria-label="Nhạc nền">🎵</button><span class="chip">🪙 <span id="bCoins">${S.coins}</span></span></div>
   <div class="main">
-    <div class="stage th-${w.theme}" id="stage">${scenery(w.theme)}<div class="amb" id="amb"></div><div class="flash" id="flash"></div>
+    <div class="stage th-${w.theme}" id="stage" data-world="${w.id}">${scenery(w.theme)}<div class="amb" id="amb"></div><div class="flash" id="flash"></div>
       <div class="hpbar"><span class="mname">${esc(w.monName)}</span><div class="hp ${w.boss?'seg':''}" id="hp">${w.boss?w.ex.map(()=>'<i></i>').join(''):'<i id="hpfill"></i>'}</div></div>
       <div class="combo" id="combo"></div>
       <div class="fighters">
@@ -805,7 +826,7 @@ function startWorld(i){
 }
 function renderQ(){
   const q=cur.queue[0];cur.locked=false;
-  $('#qcard').innerHTML=`<div class="qtop"><span class="qnum">Câu ${q.n}</span><span class="qprog">Còn ${cur.queue.length} câu để hạ quái vật</span><button class="iconbtn sm" data-a="read" aria-label="Nghe đọc câu hỏi">🔊</button></div>
+  $('#qcard').innerHTML=`<div class="qtop"><span class="qnum">Câu ${q.n}</span><span class="qprog progress-lane"><span>Câu ${cur.total-cur.queue.length+1}/${cur.total} trong màn</span><progress value="${cur.total-cur.queue.length}" max="${cur.total}" aria-label="Số câu đã vượt qua"></progress></span><button class="iconbtn sm" data-a="read" aria-label="Nghe đọc câu hỏi">🔊</button></div>
    <div class="qtext">${esc(q.q)}</div>
    <div class="opts" id="opts">${['A','B','C','D'].map((L,i)=>`<button class="opt c${i}" data-a="answer" data-v="${L}"><span class="ltr">${L}</span><span>${esc(q.o[L])}</span></button>`).join('')}</div><div id="fb"></div>`;
 }
