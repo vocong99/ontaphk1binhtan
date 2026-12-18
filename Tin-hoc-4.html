@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-bt-grade="4">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -463,6 +463,7 @@ body[data-scr="s-battle"] #homeLink,.testmode #homeLink{display:none}
   body{background:#fff}#s-cert .cert-btns{display:none}.screen:not(#s-cert){display:none!important}
 }
 </style>
+<link rel="stylesheet" href="binh-tan-theme.css">
 </head>
 <body>
 <div id="app">
@@ -691,7 +692,7 @@ function renderTitle(){
   const decos=[['☁️',4,8,0],['⭐',88,6,1],['🎈',92,38,2],['✨',6,42,.5],['☁️',74,18,1.5],['🪙',10,70,1.2],['💻',90,66,.8]];
   el.innerHTML=decos.map(d=>`<span class="deco" style="left:${d[1]}%;top:${d[2]}%;animation-delay:-${d[3]}s">${d[0]}</span>`).join('')+`
   <div class="title-wrap">
-    <div class="logo"><span class="l-top">⭐ ÔN TẬP CUỐI HỌC KÌ I ⭐</span><h1>Hành Trình<br><em>Siêu Anh Hùng</em><br>Tin Học</h1><div class="l-sub">Tin học lớp 4 • Vừa học vừa chơi</div></div>
+    <div class="logo"><span class="l-top">⭐ ÔN TẬP CUỐI HỌC KÌ I ⭐</span><h1>Hành trình<br><em>Siêu anh hùng</em></h1><div class="l-sub">Tin học lớp 4 · Phòng máy Bình Tân</div></div>
     <div class="story">Vương quốc Tin Học đang bị các <b>Quái Vật Lỗi</b> quấy phá! Hãy trả lời đúng câu hỏi để đánh bại chúng, nhận 🪙 vàng và ⭐ sao, rồi mua đồ xinh cho nhân vật nhé!</div>
     <div><b>Chọn nhân vật của em:</b></div>
     <div class="hero-pick">${Object.keys(HEROES).map(k=>`<button class="hcard ${S.hero===k?'sel':''}" data-a="pickHero" data-v="${k}">${heroSVG(k,{},S.hero===k?'happy':'')}<span>${HEROES[k].name}</span></button>`).join('')}</div>
